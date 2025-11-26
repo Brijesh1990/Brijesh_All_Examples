@@ -1,0 +1,24 @@
+Student 3 – Task: Greeting App
+
+Repo name: node_greet_student3
+
+Task Description:
+
+Node.js app prints:
+“Good Morning from Student 3!”
+
+Port 5000.
+
+Docker Compose exposes port 5000.
+
+Jenkins automates build and run.
+
+Marks (out of 5):
+
+Criteria	Marks
+App output correct	1
+Dockerfile builds image	1
+Compose runs container	1
+Jenkins builds and runs automatically	1
+Browser accessible	1
+Total	5

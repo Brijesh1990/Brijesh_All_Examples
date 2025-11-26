@@ -1,0 +1,22 @@
+Repo name: node_env_student4
+
+Task Description:
+
+Node.js app reads and prints environment variable STUDENT_NAME.
+Example output: “Hello Student4 from ENV!”
+
+Docker Compose sets STUDENT_NAME=Student4.
+
+Port 6000.
+
+Jenkins pipeline automates build & deploy.
+
+Marks (out of 5):
+
+Criteria	Marks
+ENV variable prints correctly	1
+Dockerfile builds	1
+Compose sets environment	1
+Jenkins pipeline runs	1
+Browser output verified	1
+Total	5

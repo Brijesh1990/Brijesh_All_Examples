@@ -1,0 +1,2771 @@
+/* ==== font family start ==== */
+
+@font-face {
+    font-family: 'Switzer norml-bolt';
+    src: url('fonts/Switzer-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer black';
+    src: url('fonts/Switzer-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer medium-bold';
+    src: url('fonts/Switzer-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer extra bold';
+    src: url('fonts/Switzer-Extrabold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer';
+    src: url('fonts/Switzer-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer samibold';
+    src: url('fonts/Switzer-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer';
+    src: url('fonts/Switzer-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer reguler';
+    src: url('fonts/Switzer-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Switzer';
+    src: url('fonts/Switzer-Extralight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ==== font family End ==== */
+
+
+img {
+    max-width: 100%;
+}
+
+input.text,
+input[type="text"],
+input[type="button"],
+input[type="submit"],
+input[type="email"],
+input[type="tel"],
+textarea,
+.input-checkbox {
+    outline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0px;
+}
+
+input:focus {
+    outline: 0;
+}
+
+textarea:focus {
+    outline: 0;
+}
+
+button:focus {
+    outline: 0;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+
+a:focus,
+a:hover {
+    text-decoration: none;
+    outline: 0;
+}
+
+.TC {
+    text-align: center;
+}
+
+.TL {
+    text-align: left;
+}
+
+.TR {
+    text-align: right;
+}
+
+.margin_auto {
+    margin: auto;
+    float: none;
+}
+
+.padding {
+    padding: 0;
+}
+
+.al {
+    width: 100%;
+    height: 100%;
+    display: table;
+}
+
+.alm {
+    width: 100%;
+    height: 100%;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+abbr[title] {
+    border-bottom: none !important;
+    cursor: inherit !important;
+    text-decoration: none !important;
+}
+
+body {
+    font-family: 'Switzer reguler';
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1175px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+
+/* ==== header main Start ==== */
+
+.top-area {
+    position: relative;
+    perspective: 200px;
+    overflow: hidden;
+}
+
+.top-section.mainnvbr {
+    width: 100%;
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 11;
+    transition: all 0.7s;
+    display: none;
+    background: unset;
+}
+
+.top-section.mainnvbr.changeclr {
+    display: block;
+    z-index: 99;
+    background: #9634C6;
+}
+
+.top-section.product-header {
+    display: block;
+    background: #7A0114;
+    background-color: #7A0114;
+    position: relative;
+}
+
+.top-section.product-header .header-main-mnbr {
+    padding: 30px 0;
+}
+
+.top-section.product-header .header-logo-img img {
+    width: 65px;
+}
+
+.top-section {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: 0;
+    z-index: 11;
+}
+
+.header-main-mnbr {
+    width: 100%;
+    margin: auto;
+    background: transparent;
+    padding: 23px 0px 23px;
+    position: relative;
+    z-index: 10;
+}
+
+.header-main-mnbr .container {
+    max-width: 1320px;
+}
+
+.header-section-mnvb {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-button-and-toggle {
+    display: flex;
+    gap: 40px;
+}
+
+.toggle-button-hdr-mn {
+    width: fit-content;
+}
+
+.toggle {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    border-radius: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.toggle span {
+    position: absolute;
+    width: 50px;
+    height: 6px;
+    background: white;
+    transition: 0.5s;
+}
+
+.toggle span:nth-child(1) {
+    width: 32px;
+}
+
+.toggle span:nth-child(2) {
+    transform: translateY(-12px);
+    width: 100%;
+}
+
+.toggle span:nth-child(3) {
+    transform: translateY(12px);
+    width: 100%;
+}
+
+.toggle.active span:nth-child(1) {
+    transform: translateX(60px);
+    background: #DD3084;
+}
+
+.toggle.active span:nth-child(2) {
+    width: 40px;
+    transform: translateX(0) rotate(45deg);
+    transition-delay: 0.2s;
+    background: #DD3084;
+}
+
+.toggle.active span:nth-child(3) {
+    width: 40px;
+    transform: translateX(0) rotate(-45deg);
+    transition-delay: 0.4s;
+    background: #DD3084;
+}
+
+/* ==== header main End ==== */
+/* ==== header nav-menu popup start ==== */
+
+.header-nav-menu-popup-main {
+    width: 100%;
+    height: 100vh;
+    background-color: #9634C6;
+    background: url(../images/nvbr-open-bg.png) no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    top: 0px;
+    z-index: 9;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 100px;
+    visibility: hidden;
+    transition: 0.5s;
+    opacity: 0;
+    -ms-transform: scale3d(1.3, 1.3, 1.3);
+    -webkit-transform: scale3d(1.3, 1.3, 1.3);
+    transform: scale3d(1.3, 1.3, 1.3);
+    -webkit-transform-style: preserve-3d;
+    -ms-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    display: none;
+}
+
+.header-nav-menu-popup-main ul {
+    visibility: hidden;
+}
+
+.online-order-popup-main-btn {
+    visibility: hidden;
+}
+
+.menu-open .header-nav-menu-popup-main ul {
+    visibility: visible;
+}
+
+.menu-open .header-nav-menu-popup-main .online-order-popup-main-btn {
+    visibility: visible;
+}
+
+.menu-open .header-nav-menu-popup-main {
+    transform: scale3d(1, 1, 1);
+    visibility: visible;
+    opacity: 1;
+    display: flex;
+}
+
+.menu-open {
+    overflow-y: hidden;
+}
+
+.header-nav-menu-popup-main ul {
+    padding: 0px;
+    margin: 0px;
+    width: fit-content;
+}
+
+.header-nav-menu-popup-main ul li {
+    list-style: none;
+    text-align: center;
+    margin: 0px 0px 24px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-nav-menu-popup-main ul li a {
+    text-transform: uppercase;
+    color: white;
+    font-size: 60px;
+    line-height: 90px;
+    transition: 0.5s;
+    position: relative;
+    font-family: 'Switzer norml-bolt';
+    width: fit-content;
+    margin: auto;
+}
+
+.header-nav-menu-popup-main ul li a::before {
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 6px;
+    background: #F7E42A;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.header-nav-menu-popup-main ul li a:hover::before {
+    width: 100%;
+}
+
+.online-order-popup-main-btn .smakbird-banner-button {
+    margin-top: 0px;
+}
+
+/* ==== header nav-menu popup End ==== */
+
+/* ==== navbar start ==== */
+
+/* ==== navbar demo start ==== */
+.header-main {
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    padding: 22px 0px;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+.header-sec-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logos {
+    text-transform: uppercase;
+    color: white;
+    font-size: 35px;
+    font-family: monospace;
+}
+
+.nav-menu {
+    margin: 0px;
+    padding: 0;
+    margin-right: 40px;
+}
+
+.nav-menu li {
+    list-style: none;
+    display: inline-block;
+    margin: 0px 20px;
+}
+
+.nav-menu li a {
+    font-family: 'Geologica Roman bold';
+    font-size: 14px;
+    text-decoration: none;
+    color: #271E00;
+    text-transform: uppercase;
+    padding: 10px 0px;
+    position: relative;
+}
+
+.nav-menu li a::before {
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 1px;
+    background-color: rgb(200, 16, 46);
+    bottom: 0;
+    left: 0;
+    transition: 0.5s;
+}
+
+.nav-menu li a:hover::before {
+    width: 100%;
+}
+
+.header-nav-menu-popup-main .menu-bar-main .linkedin-text h6 {
+    display: none;
+    width: 116px;
+}
+
+/* ==== nav menu hover effect start ==== */
+
+/* ==== nav menu hover effect End ==== */
+.nav-menu-main {
+    display: flex;
+    align-items: center;
+}
+
+.button-main a {
+    text-transform: uppercase;
+    background-color: #C8102E;
+    border: 4px solid #C8102E;
+    color: white;
+    font-size: 14px;
+    font-family: 'Geologica Roman bold';
+    display: flex;
+    width: fit-content;
+    padding: 14px 43px;
+}
+
+.button-main a:hover {
+    background: transparent;
+    color: #C8102E;
+}
+
+.button-main {
+    display: flex;
+    gap: 20px;
+}
+
+/* ==== toggle start ==== */
+
+.header-main-mnbr.active .header-contact-button {
+    display: none;
+}
+
+/* ==== navbar End ==== */
+
+/* ==== banner start ==== */
+
+.home-page-banner-main {
+    width: 100%;
+    margin: auto;
+    background: linear-gradient(185deg, rgba(150, 52, 198, 1) 0%, rgba(108, 49, 137, 1) 100%);
+    position: relative;
+    padding-bottom: 100px;
+}
+
+.home-page-banner-main::before {
+    position: absolute;
+    content: "";
+    width: 59%;
+    height: 82%;
+    background: url(../images/home-banner-background.png) no-repeat;
+    top: -145px;
+    right: 0;
+    background-size: 100% 100%;
+}
+
+.home-page-banner-main-rw {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 274px;
+    padding-bottom: 85px;
+    position: relative;
+    right: 40px;
+}
+
+.home-page-banner-main .container {
+    max-width: 1121px;
+}
+
+.home-page-banner-left-side-text {
+    width: 58%;
+}
+
+.home-page-banner-left-side-text h1 {
+    color: #F7E42A;
+    font-size: 150px;
+    font-family: 'Switzer norml-bolt';
+    line-height: 122px;
+}
+
+.home-page-banner-left-side-text h6 {
+    text-transform: uppercase;
+    color: white;
+    font-size: 32px;
+    line-height: 49px;
+    font-family: 'Switzer norml-bolt';
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.home-page-banner-left-side-text p {
+    line-height: 30px;
+    font-size: 18px;
+    color: white;
+    font-family: 'Switzer reguler';
+    width: 100%;
+    max-width: 568px;
+}
+
+.home-page-banner-button {
+    width: fit-content;
+    margin-top: 30px;
+}
+
+.home-page-banner-button a {
+    display: flex;
+    line-height: 26px;
+    font-size: 18px;
+    color: white;
+    font-family: 'Switzer medium-bold';
+    background: #5DC0C3;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.home-page-banner-button a:hover::before {
+    height: 100%;
+    border-radius: 0%;
+}
+
+.home-page-banner-button a:hover {
+    color: #0d3b3b;
+}
+
+.home-page-banner-button a::before {
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: #f7e42a;
+    border-radius: 0px;
+    z-index: -1;
+    transition: 0.5s;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+
+.header-contact-button {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 40px;
+}
+
+.header-contact-button a {
+    color: white;
+    font-size: 16px;
+    font-family: 'Switzer medium-bold';
+    display: flex;
+    background: #5DC0C3;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0px;
+    width: 126px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.header-contact-button a:hover::before {
+    height: 100%;
+    border-radius: 0%;
+}
+
+.header-contact-button a:hover {
+    color: #0d3b3b;
+}
+
+.header-contact-button a::before {
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: #f7e42a;
+    border-radius: 0px;
+    z-index: -1;
+    transition: 0.5s;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+
+.home-page-banner-right-image {
+    width: fit-content;
+    position: absolute;
+    right: -25px;
+    top: 165px;
+}
+
+.home-page-banner-right-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.home-page-banner-social-icon {
+    width: fit-content;
+    height: fit-content;
+    position: absolute;
+    right: -120px;
+    top: unset;
+    bottom: 325px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 11;
+}
+
+.home-page-banner-social-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+}
+
+.home-page-banner-social-icon a img {
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+
+.home-page-banner-social-icon a img:hover {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(10%) saturate(62%) hue-rotate(249deg) brightness(120%) contrast(100%);
+    transform: scale(1.1);
+}
+
+/* ==== banner End ==== */
+
+/* ==== banner scroll cnct start ==== */
+
+.home-page-scroll-down-main {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.home-page-scroll-down-main a {
+    display: flex;
+    width: 59px;
+    height: 59px;
+}
+
+.home-page-scroll-down-main a img {
+    width: 100%;
+    height: 100%;
+}
+
+.home-page-scroll-down-main a img:hover {
+    filter: brightness(0) saturate(100%) invert(98%) sepia(89%) saturate(4297%) hue-rotate(334deg) brightness(105%) contrast(94%);
+}
+
+.banner-footer-main {
+    width: 100%;
+    margin: auto;
+    max-width: 1165px;
+}
+
+.banner-footer-one {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bannr-footer-img {
+    width: 14%;
+    height: 50px;
+}
+
+.bannr-footer-img img {
+    width: 50px;
+    height: 50px;
+}
+
+.banner-footer-text {
+    width: 78%;
+}
+
+.banner-footer-text h3 {
+    font-size: 32px;
+    color: white;
+    line-height: 34px;
+    text-transform: uppercase;
+    font-family: 'Switzer extra bold';
+}
+
+.banner-footer-main .roww {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+}
+
+.banner-footer-main .roww .cl-four {
+    width: 31.33%;
+}
+
+/* ==== banner scroll cnct End ==== */
+
+/* ==== wij maken start ==== */
+
+.wij-maken-main-section {
+    width: 100%;
+    margin: auto;
+    padding: 230px 0px 175px;
+}
+
+.wij-maken-main-section .container {
+    max-width: 1175px;
+}
+
+.wij-maken-main-rw {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.wij-maken-text {
+    width: 60%;
+    z-index: 1;
+}
+
+.wij-maken-text h1 {
+    color: #F7E42A;
+    font-size: 100px;
+    line-height: 80px;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+}
+
+.wij-maken-img {
+    width: 60.2%;
+    position: absolute;
+    right: 0;
+    z-index: 0;
+}
+
+.wij-maken-sec-pera-main {
+    width: 100%;
+    margin: auto;
+    margin-top: 175px;
+}
+
+.wij-maken-pera-grn p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.wij-maken-btn-mn {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: end;
+}
+
+.wij-maken-btn-mn .header-contact-button {
+    margin-right: 0px;
+}
+
+.wij-maken-btn-mn .header-contact-button a {
+    width: 199px;
+    padding: 19px 0px;
+    font-size: 18px;
+}
+
+/* ==== wij maken End ==== */
+
+/* ==== het-gemak-section start ==== */
+
+.het-gemak-main {
+    width: 100%;
+    margin: auto;
+    background: #F7E42A;
+    padding: 140px 0px;
+    position: relative;
+}
+
+.het-gemak-main::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    top: 0;
+    height: 400px;
+    background: linear-gradient(180deg, rgba(250, 231, 7, 1) 0%, rgba(243, 227, 40, 0.499124649859944) 100%);
+}
+
+.het-gemak-main .container {
+    max-width: 1175px;
+}
+
+.het-gemak-van-main {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.het-gmak-text-cnct h1 {
+    text-transform: uppercase;
+    color: #0D3B3B;
+    font-size: 82px;
+    line-height: 69px;
+    font-family: 'Switzer norml-bolt';
+}
+
+.het-gmak-text-cnct {
+    width: 57%;
+}
+
+.het-gmak-img-pstn-mn {
+    position: absolute;
+    right: -100px;
+    width: 61%;
+    top: -200px;
+}
+
+.het-gmak-img-pstn-mn img {
+    width: 100%;
+    height: 100%;
+}
+
+.het-gmak-text-cnct p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 26px;
+    margin-top: 20px;
+}
+
+.het-gmak-acdn-mn {
+    margin-top: 55px;
+    width: 100%;
+    max-width: 92%;
+}
+
+.het-gmak-acdn-mn .accordion-button {
+    box-shadow: none;
+    background: transparent;
+    color: #0D3B3B;
+    font-size: 24px;
+    font-family: 'Switzer extra bold';
+    line-height: 26px;
+    text-transform: uppercase;
+    padding: 27px 20px 27px 0px;
+}
+
+.het-gmak-acdn-mn .accordion-button:not(.collapsed) {
+    background: transparent;
+    color: #0D3B3B;
+}
+
+.het-gmak-acdn-mn .accordion-item {
+    background-color: #ffffff00;
+}
+
+.het-gmak-acdn-mn .accordion-flush .accordion-item:first-child {
+    border-top: 1px solid #D8C703;
+}
+
+.het-gmak-acdn-mn .accordion-flush .accordion-item:last-child {
+    border-bottom: 1px solid #D8C703;
+}
+
+.het-gmak-acdn-mn .accordion-item {
+    border: 1px solid #D8C703;
+    border-left: 0;
+    border-right: 0;
+    border-top: 0;
+}
+
+.het-gmak-acdn-mn .accordion-button::after {
+    background: #9634C6;
+    width: 30px;
+    height: 4px;
+    margin: auto;
+    right: 20px;
+    position: absolute;
+    transform: rotate(90deg);
+    transition: 0.5s;
+}
+
+.het-gmak-acdn-mn .accordion-button::before {
+    background: #9634C6;
+    width: 30px;
+    height: 4px;
+    margin: auto;
+    right: 20px;
+    position: absolute;
+    content: "";
+}
+
+.accordion-button:not(.collapsed)::after {
+    transform: rotate(-180deg);
+}
+
+.het-gmak-btn-clr .header-contact-button a {
+    background: #9634C6;
+    width: 270px;
+    padding: 19px 0px;
+    font-size: 18px;
+}
+
+.het-gmak-btn-clr .header-contact-button {
+    margin: unset;
+}
+
+.het-gmak-btn-clr .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+.het-gmak-btn-clr .header-contact-button a:hover {
+    color: white;
+}
+
+.het-gmak-btn-clr .header-contact-button a:hover::before {
+    height: 100%;
+    border-radius: 0%;
+}
+
+.het-gmak-btn-clr {
+    margin-top: 38px;
+}
+
+.het-gmak-acdn-mn p {
+    margin-top: 0px;
+}
+
+.het-gmak-acdn-mn .accordion-body {
+    padding: 0px 0px 27px 0px;
+}
+
+.het-gmak-acdn-mn .accordion-body p {
+    font-size: 18px;
+    line-height: 26px;
+    color: #0D3B3B;
+}
+
+/* ==== het-gemak-section End ==== */
+
+/* ==== wat-vind section start ==== */
+
+.wat-vind-main {
+    width: 100%;
+    background: #F7E42A;
+    position: relative;
+}
+
+.wat-vind-main::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 400px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(250, 231, 7, 0.5663515406162465) 0%, rgba(243, 227, 40, 1) 100%);
+}
+
+
+.wat-vind-main::after {
+    position: absolute;
+    content: "";
+    width: 53%;
+    height: 100%;
+    bottom: 0;
+    right: 0;
+    background-image: url(../images/Laag1.png);
+    background-repeat: no-repeat;
+    background-position-y: 463px;
+    background-size: 100% 100%;
+}
+
+.wat-vind-main .container {
+    max-width: 1312px;
+}
+
+.wat-vind-head-mn h1 {
+    font-size: 82px;
+    line-height: 69px;
+    color: #0D3B3B;
+    text-align: center;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.wat-vind-head-mn p {
+    font-size: 18px;
+    color: #0D3B3B;
+    line-height: 26px;
+    text-align: center;
+    width: 100%;
+    max-width: 70%;
+    margin: auto;
+}
+
+.wat-vind-img-and-text-main {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    position: relative;
+    padding-bottom: 36%;
+}
+
+.wat-vindimg-pstn-mn {
+    position: absolute;
+    top: -70px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 59%;
+    z-index: 1;
+}
+
+.wat-vindimg-pstn-mn img {
+    width: 100%;
+    height: 100%;
+}
+
+.wat-vind-text-one {
+    width: 23%;
+}
+
+.wat-vind-text-one h4 {
+    font-size: 34px;
+    line-height: 30px;
+    color: #F6A314;
+    font-family: 'Switzer extra bold';
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.wat-vind-text-one p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.wat-vind-button-pstn {
+    position: absolute;
+    width: fit-content;
+    right: 16px;
+    bottom: 85px;
+}
+
+.wat-vind-button-pstn .header-contact-button a {
+    width: 228px;
+    background: #9634C6;
+    padding: 21px 0px;
+}
+
+.wat-vind-button-pstn .header-contact-button a:hover {
+    color: white;
+}
+
+.wat-vind-button-pstn .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+/* ==== wat-vind section End ==== */
+
+/* ==== home page help line start ====  */
+
+.home-page-help-line-main {
+    width: 100%;
+    margin: auto;
+    background: #F6A314;
+    padding: 158px 0px 100px;
+}
+
+.home-page-help-line-main .container {
+    max-width: 1318px;
+}
+
+.homepage-hlp-ln-sec {
+    width: 100%;
+    margin: auto;
+}
+
+.help-line-hmpg-head h1 {
+    text-transform: uppercase;
+    font-size: 82px;
+    line-height: 69px;
+    color: #F7E42A;
+    font-family: 'Switzer norml-bolt';
+}
+
+.help-ling-frm-mn input {
+    border: none;
+    outline: none;
+    background: white;
+    color: #0D3B3B;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    width: 100%;
+    font-size: 29px;
+    line-height: 26px;
+    font-family: 'Switzer extra bold';
+    padding: 10px 30px;
+}
+
+.help-ling-frm-mn input::placeholder {
+    color: #F7E42A;
+}
+
+.help-ling-frm-mn a {
+    color: white;
+    font-size: 18px;
+    font-family: 'Switzer medium-bold';
+    display: flex;
+    background: #9634C6;
+    align-items: center;
+    justify-content: center;
+    padding: 19px 0px;
+    width: 204px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    margin-left: auto;
+}
+
+.help-ling-frm-mn a:hover::before {
+    height: 100%;
+    border-radius: 0%;
+}
+
+.help-ling-frm-mn a::before {
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: #0D3B3B;
+    border-radius: 0px;
+    z-index: -1;
+    transition: 0.5s;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+
+.help-line-hmpg-head {
+    padding-right: 40px;
+}
+
+/* ==== home page help line End ====  */
+
+/* ==== wat zeegen section start ==== */
+
+.wat-zeegen-main {
+    width: 100%;
+    margin: auto;
+    padding: 134px 0px;
+    position: relative;
+    margin-bottom: 385px;
+}
+
+.wat-zeegen-main .container {
+    max-width: 1261px;
+}
+
+.wat-xeegen-mn-sld {
+    width: 100%;
+    margin: auto;
+}
+
+.wat-zee-head {
+    width: 100%;
+    max-width: 60%;
+}
+
+.wat-zee-head h1 {
+    color: #9634C6;
+    font-size: 82px;
+    text-transform: uppercase;
+    line-height: 69px;
+    font-family: 'Switzer norml-bolt';
+}
+
+.wat-zeggen-sld-mn {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 54px;
+}
+
+.wat-zeegn-pera {
+    width: 25%;
+}
+
+.wat-zeegn-pera p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.wat-slider-main-sec {
+    position: absolute;
+    width: 70%;
+    right: 0;
+    bottom: -235px;
+}
+
+.wat-slidercard-main {
+    width: 100%;
+    margin: auto;
+}
+
+.wat-card-slide-one {
+    width: 46%;
+    min-height: 544px;
+    padding: 48px;
+    position: relative;
+    margin: 0px 12px;
+}
+
+.wat-card-slide-one.pink {
+    background: #DD3084;
+}
+
+.wat-card-slide-one.green {
+    background: #5DC0C3;
+}
+
+.wat-card-slide-one.yellow {
+    background: #F7E42A;
+}
+
+.wat-card-slide-one.yello-dark {
+    background: #F6A314;
+}
+
+.wat-card-slide-one.green-drk {
+    background: #0d3b3b;
+}
+
+.wat-card-img {
+    width: fit-content;
+    margin: auto;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+
+.wat-card-img h1 {
+    font-size: 200px;
+    line-height: 26px;
+    color: white;
+    font-family: 'Switzer extra bold';
+}
+
+.wat-cmt-cntant {
+    width: 100%;
+    margin: auto;
+    margin-top: 128px;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.wat-cmt-cntant h3 {
+    color: white;
+    font-size: 35px;
+    line-height: 36px;
+    font-family: 'Switzer extra bold';
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.wat-cmt-cntant p {
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    line-height: 26px;
+    margin-top: 38px;
+    margin-bottom: 38px;
+}
+
+.wat-cmt-cntant h6 {
+    text-align: center;
+    font-size: 18px;
+    line-height: 26px;
+    color: white;
+}
+
+.wat-zeegen-main .slick-track {
+    position: relative;
+    top: 0;
+    left: unset;
+    right: 47%;
+    display: block;
+    margin: auto;
+}
+
+.wat-zeegen-main .slick-list.draggable {
+    padding: 0px 150px 0px 0px !important;
+}
+
+.wat-zeegen-main .slick-dots li {
+    margin: 0;
+    width: 100%;
+    height: fit-content;
+    padding: 14px 0;
+    transition: all 0.5s;
+}
+
+.wat-zeegen-main .slick-dots li.slick-active button {
+    height: 13px;
+    background-color: #9634C6;
+}
+
+.wat-zeegen-main .slick-dots li button {
+    width: 151px;
+    height: 13px;
+    background-color: #000;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+}
+
+.wat-zeegen-main .slick-dots {
+    bottom: -70px;
+    width: auto;
+    margin: 0;
+    flex-wrap: nowrap;
+    display: flex !important;
+    align-items: center;
+}
+
+.wat-zeegen-main .slick-dots li button:before {
+    content: "";
+}
+
+.wat-zeegen-main .slick-next {
+    left: -58px;
+    background-image: url(../images/arrow-sld.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 48px;
+    height: 48px;
+    top: unset;
+    bottom: 0;
+    transform: rotate(180deg);
+}
+
+.wat-zeegen-main .slick-prev {
+    top: unset;
+    bottom: 0;
+    left: -121px;
+    background-image: url(../images/arrow-sld.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 48px;
+    height: 48px;
+}
+
+/* ==== wat zeegen section End ==== */
+
+/* =========== footer start =========== */
+
+.footer-main {
+    width: 100%;
+    margin: auto;
+    padding: 80px 0px;
+    background: linear-gradient(180deg, rgba(13, 59, 59, 1) 0%, rgba(13, 59, 59, 0.499124649859944) 100%);
+    background: #0D3B3B;
+}
+
+.footer-main .container {
+    max-width: 1224px;
+}
+
+.footer-contant-flx-mn {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.text-one-for-ftr ul li a {
+    color: white;
+    font-size: 16px;
+    position: relative;
+}
+
+.text-one-for-ftr ul li a::before {
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 1px;
+    background: #F7E42A;
+    bottom: -5px;
+    left: 0;
+    transition: 0.5s;
+}
+
+.text-one-for-ftr ul li a:hover::before {
+    width: 100%;
+}
+
+
+.text-one-for-ftr ul li {
+    list-style: none;
+    margin: 10px 0px;
+}
+
+
+.text-one-for-ftr ul {
+    padding: 0px;
+    margin-bottom: 0px;
+}
+
+.text-one-for-three ul li a {
+    color: white;
+    font-size: 16px;
+}
+
+.text-one-for-three ul li {
+    list-style: none;
+    margin: 10px 0px;
+    text-align: end;
+}
+
+.text-one-for-three ul {
+    padding: 0px;
+    margin-bottom: 0px;
+}
+
+.social-menu-ftr {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.social-menu-ftr a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50px;
+    background: #DD3084;
+    color: white;
+    font-size: 24px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.social-menu-ftr a:hover {
+    color: #0D3B3B;
+}
+
+.social-menu-ftr a:hover::before {
+    transform: translateY(0px);
+}
+
+.social-menu-ftr a::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    background: #F7E42A;
+    border-radius: 50px;
+    z-index: -1;
+    transform: translateY(60px);
+    transition: 0.5s;
+}
+
+/* =========== footer End =========== */
+
+/* ==== product page banner start ==== */
+
+.product-page-banner-start {
+    width: 100%;
+    margin: auto;
+    background-image: url(../images/banner-gradiunt-bg.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding-top: 236px;
+    padding-bottom: 108px;
+}
+
+.product-page-banner-start .container {
+    max-width: 1181px;
+}
+
+.product-page-banner-start h1 {
+    text-transform: uppercase;
+    font-size: 100px;
+    color: #F7E42A;
+    line-height: 80px;
+    font-family: 'Switzer norml-bolt';
+    width: 100%;
+    max-width: 730px;
+    margin-bottom: 38px;
+}
+
+.product-page-banner-start p {
+    font-size: 18px;
+    line-height: 30px;
+    color: white;
+    width: 100%;
+    max-width: 555px;
+}
+
+/* ==== product page banner End ==== */
+
+/* ==== De slimme section start ==== */
+
+.de-slimme-section-main {
+    width: 100%;
+    margin: auto;
+    padding: 73px 0px;
+}
+
+.de-slimme-section-main .container {
+    max-width: 1181px;
+}
+
+.de-slimme-contant-img {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.de-slimme-text-mn h1 {
+    color: #5DC0C3;
+    font-size: 60px;
+    line-height: 51px;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.de-slimme-text-mn {
+    width: 52%;
+}
+
+.de-slimme-text-mn p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    width: 100%;
+    max-width: 485px;
+}
+
+.de-slimme-btn-mn .home-page-banner-button a {
+    width: 295px;
+}
+
+.de-slimme-img {
+    position: absolute;
+    right: 0px;
+    top: -335px;
+    width: 60%;
+}
+
+.de-slimme-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ==== De slimme section End ==== */
+
+/* ==== de-slimme-section-two start ==== */
+
+.de-slimme-sec-two-main .container {
+    max-width: 1181px;
+}
+
+.de-slimme-sec-two-main {
+    width: 100%;
+    margin: auto;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: -40px;
+    padding-top: 40px;
+}
+
+.de-slimme-two-img {
+    width: 49%;
+}
+
+.de-slimme-two-img img {
+    width: 100%;
+    margin: auto;
+}
+
+.de-slimme-two-contant {
+    width: 44%;
+}
+
+.deslimme-two-img-text-mn {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.deslimg-text-two-contant {
+    width: 85%;
+}
+
+.deslimg-text-two-contant h4 {
+    color: #0D3B3B;
+    text-transform: uppercase;
+    font-family: 'Switzer norml-bolt';
+    font-size: 26px;
+}
+
+.deslimg-text-two-contant p {
+    color: #0D3B3B;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.deslimme-img-two-cntc {
+    width: 65px;
+    height: auto;
+    text-align: center;
+}
+
+.deslimme-sec-button .header-contact-button a {
+    background: #9634C6;
+    width: 221px;
+    padding: 19px 0px;
+    font-size: 18px;
+}
+
+.deslimme-sec-button .header-contact-button {
+    margin: unset;
+}
+
+.deslimme-sec-button .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+.deslimme-sec-button .header-contact-button a:hover {
+    color: white;
+}
+
+/* ==== de-slimme-section-two End ==== */
+
+/* ==== gemak in drie section start ==== */
+
+.gemak-in-drie-main {
+    width: 100%;
+    margin: auto;
+    padding: 140px 0px 85px;
+    background: #DD3084;
+}
+
+.gemak-in-drie-main .container {
+    max-width: 1181px;
+}
+
+.gemak-in-drie-head h1 {
+    text-transform: uppercase;
+    color: #F7E42A;
+    font-size: 60px;
+    line-height: 60px;
+    text-align: center;
+    font-family: 'Switzer norml-bolt';
+}
+
+.gemak-in-drie-head p {
+    font-size: 18px;
+    color: white;
+    line-height: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.gemak-in-drie-head-rw {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 42px;
+}
+
+.gemak-in-drie-main-card {
+    width: 26%;
+}
+
+.gemak-card-number {
+    text-align: center;
+    font-size: 100px;
+    line-height: 78px;
+    font-family: 'Switzer norml-bolt';
+    color: #F7E42A;
+}
+
+.gemak-card-head h4 {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+    margin: 24px 0px 8px;
+    line-height: 28px;
+}
+
+.gemak-card-head p {
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.gemak-in-drie-button-sec-tw .header-contact-button a {
+    background: #9634C6;
+    width: 221px;
+    padding: 19px 0px;
+    font-size: 18px;
+}
+
+.gemak-in-drie-button-sec-tw .header-contact-button {
+    margin: auto;
+}
+
+.gemak-in-drie-button-sec-tw {
+    margin-top: 48px;
+}
+
+.gemak-in-drie-button-sec-tw .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+
+.gemak-in-drie-button-sec-tw .header-contact-button a:hover {
+    color: white;
+}
+
+/* ==== gemak in drie section End ==== */
+
+/* ==== producten section for product page start ==== */
+
+.producten-section-for-product-page-main {
+    width: 100%;
+    margin: auto;
+}
+
+
+.producten-section-for-product-page-main .wat-vind-main {
+    background: #DD3084;
+}
+
+
+.producten-section-for-product-page-main .wat-vind-main::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 400px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(0deg, rgba(135, 9, 72, 1) 0%, rgba(221, 44, 132, 0.499124649859944) 100%);
+}
+
+.producten-section-for-product-page-main .wat-vind-main::after {
+    filter: brightness(0) saturate(100%) invert(31%) sepia(36%) saturate(5469%) hue-rotate(265deg) brightness(79%) contrast(94%);
+}
+
+.producten-section-for-product-page-main .wat-vind-head-mn h1 {
+    color: #F7E42A;
+}
+
+.producten-section-for-product-page-main .wat-vind-head-mn p {
+    color: white;
+    max-width: 90%;
+}
+
+.producten-section-for-product-page-main .wat-vind-text-one h4 {
+    color: #F7E42A;
+}
+
+.producten-section-for-product-page-main .wat-vind-text-one p {
+    color: white;
+}
+
+/* ==== producten section for product page End ==== */
+
+/* ==== product-page FAQ section start ==== */
+
+.product-page-faq-section-main {
+    width: 100%;
+    margin: auto;
+    padding: 170px 0px 250px;
+    background-color: #5DC0C3;
+}
+
+.product-page-faq-section-main .container {
+    max-width: 1247px;
+}
+
+.product-page-faq-left-right-main {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-page-left-main {
+    width: 37%;
+}
+
+.product-page-left-main h1 {
+    color: white;
+    text-transform: uppercase;
+    font-size: 60px;
+    line-height: 51px;
+    font-family: 'Switzer norml-bolt';
+    margin-bottom: 30px;
+}
+
+.product-page-left-main p {
+    line-height: 30px;
+    color: white;
+    font-size: 18px;
+}
+
+.product-page-right-main {
+    width: 58%;
+}
+
+.product-page-right-main .accordion-item:first-of-type .accordion-button {
+    border-radius: 0px !important;
+}
+
+.product-page-right-main .accordion-button {
+    box-shadow: none;
+    border: 1px solid #0D3B3B;
+    background: transparent;
+    font-size: 23px;
+    font-family: 'Switzer samibold';
+    color: white;
+}
+
+.product-page-right-main .accordion-button:not(.collapsed) {
+    background: unset;
+    border: 1px solid #0D3B3B;
+    color: white;
+}
+
+.product-page-right-main .accordion-item {
+    background: transparent;
+    border: unset;
+    margin-bottom: 9px;
+}
+
+.product-page-right-main .accordion-body {
+    border: 1px solid #0D3B3B;
+    border-top: unset;
+    padding: 0rem 1.25rem 1rem 1.25rem;
+}
+
+.product-page-right-main .accordion-body p {
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.product-page-right-main .accordion-collapse {
+    background: #0D3B3B;
+}
+
+.product-page-right-main .accordion-button {
+    background: #0D3B3B !important;
+}
+
+.product-page-right-main .accordion-button.collapsed {
+    background: transparent !important;
+}
+
+.product-page-right-main .accordion-button::after {
+    background-image: unset;
+    position: absolute;
+    content: "";
+    right: 20px;
+    width: 18px;
+    height: 2px;
+    background: #F7E42A;
+    transform: rotate(90deg);
+}
+
+.product-page-right-main .accordion-button::before {
+    background-image: unset;
+    position: absolute;
+    content: "";
+    right: 20px;
+    width: 18px;
+    height: 2px;
+    background: #F7E42A;
+}
+
+.product-page-right-main .accordion-button:not(.collapsed)::after {
+    transform: rotate(-180deg);
+}
+
+/* ==== product-page FAQ section End ==== */
+
+/* ==== product page klaar section start ==== */
+
+.product-page-klaar-section-main {
+    width: 100%;
+    margin: auto;
+}
+
+.product-page-klaar-section-main .de-slimme-img {
+    top: -255px;
+}
+
+.product-page-klaar-section-main .home-page-banner-button a {
+    width: 199px;
+}
+
+.product-page-klaar-section-main .de-slimme-text-mn h1 {
+    color: #9634C6;
+    width: 100%;
+    max-width: 85%;
+}
+
+.product-page-klaar-section-main .de-slimme-text-mn p {
+    width: 100%;
+    max-width: 508px;
+}
+
+.product-page-klaar-section-main .de-slimme-section-main {
+    padding: 74px 0px 220px;
+}
+
+/* ==== product page klaar section End ==== */
+
+/* ==== verenigingen-page start ==== */
+
+.product-page-banner-start.verenigingen-page h1 {
+    max-width: 90%;
+    width: 100%;
+}
+
+.product-page-banner-start.verenigingen-page p {
+    max-width: 548px;
+}
+
+.verenigingen-page-main {
+    width: 100%;
+    margin: auto;
+}
+
+.verenigingen-page-main .de-slimme-img {
+    position: absolute;
+    right: 0px;
+    top: -360px;
+    width: 46%;
+    height: 822px;
+}
+
+.verenigingen-page-main .de-slimme-img img {
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.verenigingen-page-main .de-slimme-text-mn p {
+    width: 100%;
+    max-width: 572px;
+}
+
+/* ==== verenigingen onze section start ===== */
+
+.verenigingen-onze-section-main {
+    width: 100%;
+    margin: auto;
+    padding: 100px 0px;
+}
+
+.verenigingen-onze-section-main .container {
+    max-width: 1269px;
+}
+
+.verenigingen-onze-head h1 {
+    text-align: center;
+    font-size: 60px;
+    color: #0D3B3B;
+    line-height: 60px;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.verenigingen-onze-head p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.verenigingen-onze-logo-img-main {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 90px;
+}
+
+.verenigingen-logo-img {
+    width: 27.33%;
+}
+
+.verenigingen-logo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==== verenigingen onze section End ===== */
+
+/* ==== verenigingen page volledig section start ==== */
+
+.verenigingen-volledig-main {
+    width: 100%;
+    margin: auto;
+    background: #F7E42A;
+    padding: 100px 0px;
+}
+
+.verenigingen-volledig-main .container {
+    max-width: 1231px;
+}
+
+.verenigingen-volledig-main .gemak-in-drie-head h1 {
+    color: #0D3B3B;
+}
+
+.verenigingen-volledig-main .gemak-in-drie-head p {
+    color: #0D3B3B;
+}
+
+.gemak-card-number-img {
+    width: fit-content;
+    margin: auto;
+}
+
+.verenigingen-volledig-main .gemak-card-head h4,
+.verenigingen-volledig-main .gemak-card-head p {
+    color: #0D3B3B;
+}
+
+.verenigingen-volledig-main .gemak-card-head h4 {
+    margin: 19px 0px 8px;
+}
+
+.verenigingen-volledig-main .gemak-in-drie-head-rw {
+    max-width: 1086px;
+}
+
+/* ==== verenigingen page volledig section End ==== */
+
+/* ==== meer services section start ==== */
+
+.meer-services-main {
+    width: 100%;
+    margin: auto;
+    background: #F7E42A;
+    padding-bottom: 190px;
+    position: relative;
+}
+
+.meer-services-main::after {
+    position: absolute;
+    content: "";
+    width: 54%;
+    height: 80%;
+    bottom: 0;
+    right: 0;
+    background-image: url(../images/Laag1.png);
+    background-repeat: no-repeat;
+    background-position-y: 460px;
+    background-size: 100% 100%;
+}
+
+.meer-services-main .container {
+    max-width: 1288px;
+}
+
+.meer-services-on-main-rw {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.meer-services-on-img {
+    width: 49%;
+}
+
+.meer-srvces-imgone {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+}
+
+.meer-services-containt-txt {
+    width: 45%;
+}
+
+.meer-services-containt-txt h1 {
+    font-size: 60px;
+    line-height: 51px;
+    color: #0D3B3B;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+}
+
+.meer-services-containt-txt p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    margin: 30px 0px;
+}
+
+.meer-services-button .header-contact-button a {
+    background: #9634C6;
+    padding: 21px 0px;
+    width: 295px;
+}
+
+.meer-services-button .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+.meer-services-button .header-contact-button a:hover {
+    color: white;
+}
+
+.meer-services-button .header-contact-button {
+    margin: unset;
+}
+
+.wat-zeegen-main.verenigingen-pg .wat-slider-main-sec {
+    position: absolute;
+    width: 70%;
+    right: 0;
+    bottom: unset;
+}
+
+.wat-zeegen-main.verenigingen-pg .wat-zeggen-sld-mn {
+    position: relative;
+}
+
+.wat-zeegen-main.verenigingen-pg .wat-zeegn-pera {
+    position: absolute;
+}
+
+.wat-zeegen-main.verenigingen-pg {
+    padding: 134px 0px 300px;
+}
+
+.wat-zeegen-main.verenigingen-pg .wat-zee-head {
+    width: 100%;
+    max-width: 75%;
+}
+
+/* ==== meer services section End ==== */
+
+/* ==== bied section start ==== */
+
+.bied-page-main {
+    width: 100%;
+    margin: auto;
+}
+
+.bied-page-main .meer-services-main::after {
+    position: unset;
+}
+
+.bied-page-main .meer-services-main {
+    padding: 20px 0px 100px;
+    background: transparent;
+}
+
+.bied-page-main .meer-services-containt-txt {
+    width: 46%;
+}
+
+.bied-page-main .meer-services-containt-txt h1 {
+    color: #9634C6;
+}
+
+.bied-page-main .meer-services-containt-txt p {
+    color: #0D3B3B;
+}
+
+.bied-page-main .meer-services-button .header-contact-button a {
+    background: #5DC0C3;
+    padding: 21px 0px;
+    width: 365px;
+}
+
+.bied-page-main .meer-services-button .header-contact-button a:hover {
+    color: #0D3B3B;
+}
+
+.bied-page-main .meer-services-button .header-contact-button a::before {
+    background: #f7e42a;
+}
+
+.wat-zeegen-main.verenigingen-pg .container {
+    max-width: 1288px;
+}
+
+.verenigingen-page-main.zakalijk-page .de-slimme-text-mn h1 {
+    width: 100%;
+    max-width: 88%;
+}
+
+.product-page-banner-start.verenigingen-page.zakalijk-page {
+    padding-top: 236px;
+    padding-bottom: 50px;
+}
+
+.verenigingen-page-main.zakalijk-page .de-slimme-img {
+    position: absolute;
+    right: -76px;
+    top: -300px;
+    width: 51%;
+    height: 796px;
+}
+
+.verenigingen-page-main.zakalijk-page .home-page-banner-button a {
+    width: 236px;
+}
+
+.bied-page-main.zakalijk-page-blg-sec .header-contact-button a {
+    width: 312px;
+}
+
+.bied-page-main.zakalijk-page-blg-sec .meer-services-main {
+    padding: 100px 0px;
+}
+
+/* ==== bied section End ==== */
+
+/* ==== voordelen section start ==== */
+
+.voordelen-section-main {
+    width: 100%;
+    margin: auto;
+    padding: 120px 0px 300px;
+    background: #F7E42A;
+    position: relative;
+}
+
+.voordelen-section-main::after {
+    position: absolute;
+    content: "";
+    width: 54%;
+    height: 80%;
+    bottom: 0;
+    right: 0;
+    background-image: url(../images/Laag1.png);
+    background-repeat: no-repeat;
+    background-position-y: 460px;
+    background-size: 100% 94%;
+}
+
+.voordelen-bnd-mnrw {
+    display: flex;
+    width: 100%;
+    margin: auto;
+    justify-content: space-between;
+    position: relative;
+}
+
+.veerdelen-img-mn {
+    width: 57%;
+    position: absolute;
+    top: -197px;
+    left: -98px;
+}
+
+.veerdelen-img-mn .vdlnd-img {
+    width: 100%;
+    height: 100%;
+}
+
+.veerdelen-img-mn .vdlnd-img img {
+    width: 100%;
+    height: 100%;
+}
+
+.voordelen-main-section-contant {
+    width: 45%;
+    margin-left: auto;
+}
+
+.voordelen-main-section-contant h1 {
+    margin-bottom: 30px;
+    font-size: 60px;
+    color: #0D3B3B;
+    font-family: 'Switzer norml-bolt';
+    text-transform: uppercase;
+    line-height: 51px;
+}
+
+.vdlnd-pera-sec-cntnt-mn .vdlnd-pera-blt p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    font-family: 'Switzer norml-bolt';
+    margin-bottom: 0px;
+}
+
+.vdlnd-pera-sec-cntnt-mn p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.verenigingen-page-main.zakalijk-page .de-slimme-section-main {
+    padding: 73px 0px 150px;
+}
+
+.voordelen-section-main.zakalijk-page-pg .container {
+    max-width: 1310px;
+}
+
+.zakalijk-page-pg-vdlnd-btn .header-contact-button a {
+    background: #9634C6;
+    width: 295px;
+    padding: 21px 0px;
+}
+
+.zakalijk-page-pg-vdlnd-btn .header-contact-button a:hover {
+    color: white;
+}
+
+.zakalijk-page-pg-vdlnd-btn .header-contact-button a::before {
+    background: #0D3B3B;
+}
+
+.zakalijk-page-pg-vdlnd-btn .header-contact-button {
+    margin: unset;
+}
+
+/* ==== voordelen section End ==== */
+
+/* ==== verenigingen-page End ==== */
+
+/* ==== our-ons page start ==== */
+
+.product-page-banner-start.our-ons h1 {
+    max-width: 95%;
+    width: 100%;
+}
+
+.verenigingen-page-main.our-ones .de-slimme-img {
+    height: unset;
+    top: -259px;
+    right: -74px;
+    width: 51%;
+}
+
+.verenigingen-page-main.our-ones .de-slimme-btn-mn .home-page-banner-button a {
+    width: 236px;
+}
+
+.verenigingen-page-main.our-ones .de-slimme-section-main {
+    padding: 73px 0px 175px;
+}
+
+.verenigingen-page-main.our-ones .veerdelen-img-mn {
+    top: -225px;
+}
+
+.voordelen-section-main.over-ons::after {
+    position: unset;
+}
+
+.voordelen-section-main.over-ons {
+    padding: 120px 0px 250px;
+}
+
+.onze-missie-main-sec .meer-services-main::after {
+    position: absolute;
+    content: "";
+    width: 54%;
+    height: 100%;
+    bottom: 0;
+    right: 0;
+    background-image: url(../images/Laag1.png);
+    background-repeat: no-repeat;
+    background-position-y: 470px;
+    background-size: 100% 100%;
+}
+
+.onze-missie-main-sec .meer-services-main {
+    padding-bottom: 160px;
+}
+
+.onze-missie-main-sec .meer-services-main .meer-services-containt-txt {
+    margin-bottom: 100px;
+}
+
+.onze-missie-main-sec .meer-services-button .header-contact-button a {
+    background: #9634C6;
+    padding: 21px 0px;
+    width: 273px;
+}
+
+.voordelen-section-main.over-ons .veerdelen-img-mn {
+    width: 64%;
+    position: absolute;
+    top: -225px;
+    left: -166px;
+}
+
+/* ==== our-ons page End ==== */
+
+/* ==== onze-missie start ==== */
+
+.onze-missie-main-sec {
+    width: 100%;
+    margin: auto;
+}
+
+.onze-missie-main-sec .meer-services-on-img {
+    z-index: 1;
+}
+
+/* ==== onze-missie End ==== */
+
+/* ==== gemak van onze section start ==== */
+
+.gemak-van-onze-section-over-ons {
+    width: 100%;
+    margin: auto;
+}
+
+.gemak-van-onze-section-over-ons .het-gemak-main {
+    background: transparent;
+}
+
+.gemak-van-onze-section-over-ons .het-gemak-main::before {
+    position: unset;
+}
+
+.home-page-help-line-main.over-ons-pg {
+    padding: 158px 0px 120px;
+}
+
+/* ==== gemak van onze section End ==== */
+
+/* ==== contact us page start ==== */
+
+.product-page-banner-start.contact-us h1 {
+    max-width: 100%;
+    text-align: center;
+}
+
+.product-page-banner-start.contact-us p {
+    max-width: 100%;
+    text-align: center;
+}
+
+.product-page-banner-start.contact-us .container {
+    max-width: 1240px;
+}
+
+/* ==== contact page form start ==== */
+
+.contact-us-frm-mn {
+    width: 100%;
+    margin: auto;
+}
+
+.contact-frm-mn-rw {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-form-left {
+    width: 50%;
+    padding-left: 160px;
+    padding: 115px 130px 88px 160px;
+}
+
+.contact-form-right {
+    width: 50%;
+    background: #5DC0C3;
+    padding: 115px 150px 65px 77px;
+}
+
+.contact-form-left h1 {
+    text-transform: uppercase;
+    color: #5DC0C3;
+    font-size: 60px;
+    line-height: 51px;
+    font-family: 'Switzer norml-bolt';
+    width: 100%;
+    max-width: 60%;
+    margin-bottom: 30px;
+}
+
+.cnct-frm-pera {
+    width: 100%;
+    margin: auto;
+}
+
+.cnct-frm-pera p {
+    color: #0D3B3B;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.cnct-frm-pera p a {
+    color: #0D3B3B;
+}
+
+.cnct-frm-pera .cnct-frm-blt-pera p {
+    font-family: 'Switzer norml-bolt';
+    margin-bottom: 0px;
+}
+
+.social-contact-media {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.social-contact-media a {
+    display: flex;
+    width: 40px;
+    height: 40px;
+}
+
+.social-contact-media a:hover img {
+    filter: brightness(0) saturate(100%) invert(20%) sepia(16%) saturate(1532%) hue-rotate(132deg) brightness(96%) contrast(102%);
+}
+
+.social-contact-media a img {
+    width: 100%;
+    height: 100%;
+}
+
+.contact-form-right h1 {
+    text-transform: uppercase;
+    font-size: 60px;
+    color: #0D3B3B;
+    line-height: 51px;
+    font-family: 'Switzer norml-bolt';
+    margin-bottom: 30px;
+}
+
+.contact-form-pera-right p {
+    font-size: 18px;
+    line-height: 30px;
+    color: #0D3B3B;
+}
+
+.contact-rdo-chek {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.contact-rdo-chek .form-check-input {
+    background-color: transparent;
+    border: 1px solid black;
+    box-shadow: unset;
+}
+
+.contact-rdo-chek .form-check-input:checked {
+    background-image: unset;
+    background-color: #9634C6;
+    box-shadow: inset 0px 0px 0px 3px #5dc0c3;
+}
+
+.contact-us-page-form-ipt-main {
+    width: 100%;
+}
+
+.contact-us-page-form-ipt-main input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    border-bottom: 1px solid #0D3B3B;
+    margin-bottom: 34px;
+}
+
+.contact-us-page-form-ipt-main input::placeholder {
+    color: #F0E9E1;
+}
+
+.contact-us-page-form-ipt-main textarea {
+    width: 100%;
+    padding: 10px 10px 0px 10px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    border-bottom: 1px solid #0D3B3B;
+    margin-bottom: 34px;
+    height: auto;
+    padding-top: 150px;
+}
+
+.contact-us-page-form-ipt-main textarea::placeholder {
+    color: #F0E9E1;
+}
+
+.contact-sbmit-btn .header-contact-button a {
+    background: #DD3084;
+    padding: 21px 0px;
+    width: 187px;
+}
+
+.contact-sbmit-btn .header-contact-button {
+    margin: unset;
+}
+
+.contact-us-page-map-main {
+    width: 100%;
+    font-size: 0px;
+    margin: auto;
+}
+
+.contact-us-page-map-main iframe {
+    width: 100%;
+    height: 580px;
+}
+
+/* ==== contact page form End ==== */
+
+/* ==== contact us page End ==== */

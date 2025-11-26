@@ -1,0 +1,23 @@
+Student 4 – Task: Environment Variable App
+
+Repository name: java_env_student4
+App Port: 8084
+
+Task:
+
+Java app reads environment variable STUDENT_NAME and prints:
+“Hello from ${STUDENT_NAME}!”
+
+docker-compose.yml sets STUDENT_NAME=Student4.
+
+Jenkins pipeline builds and deploys image.
+
+Marks (out of 5):
+
+Criteria	Marks
+ENV variable output correct	1
+Dockerfile builds successfully	1
+Compose passes environment variable	1
+Jenkins pipeline works	1
+App verified in browser	1
+Total	5

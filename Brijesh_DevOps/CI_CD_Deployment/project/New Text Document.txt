@@ -1,0 +1,190 @@
+20 Beginner Projects — Docker + Kubernetes + Jenkins (No Monitoring/Security)
+1. Containerize a Simple Python Flask App
+
+Goal: Build a Flask “Hello World” app, write Dockerfile, deploy on Kubernetes.
+
+Pipeline: Jenkins builds and deploys container to Minikube.
+
+Key Tools: Python, Flask, Docker, Kubernetes, Jenkins.
+
+Learning Focus: Container basics + Deployment manifest.
+
+2. Node.js Express API with Jenkins CI
+
+Goal: Create a REST API (GET/POST endpoints), Dockerize it, deploy on k8s.
+
+Pipeline: Jenkinsfile to build, push image, apply manifests.
+
+Key Tools: Node.js, Express, Docker, Kubernetes, Jenkins.
+
+3. Java Spring Boot CRUD Service
+
+Goal: CRUD API for “Students” using Spring Boot.
+
+Pipeline: Jenkins builds JAR, creates image, deploys.
+
+Key Tools: Java, Maven, Docker, Kubernetes, Jenkins.
+
+4. Simple React Frontend + Flask Backend
+
+Goal: Two containers: React (frontend) and Flask (backend).
+
+Pipeline: Jenkins builds both images, deploys to k8s via Deployment + Service.
+
+Key Tools: React, Flask, Docker, Kubernetes, Jenkins.
+
+Focus: Multi-container workflow.
+
+5. Docker Compose → Kubernetes Conversion
+
+Goal: Create multi-container app using Compose, then migrate to Kubernetes.
+
+Pipeline: Jenkins automates the transition.
+
+Key Tools: Docker Compose, Kubernetes, Jenkins.
+
+Focus: Understanding orchestration evolution.
+
+6. Nginx Reverse Proxy for a Web App
+
+Goal: Deploy backend + Nginx reverse proxy container on k8s.
+
+Pipeline: Jenkins pipeline builds both containers and applies YAMLs.
+
+Key Tools: Nginx, Docker, Kubernetes, Jenkins.
+
+Focus: Service networking and routing.
+
+7. Jenkins Declarative Pipeline for Docker Build
+
+Goal: Create a Jenkins pipeline to build and tag Docker images from source.
+
+Key Tools: Docker, Jenkins.
+
+Focus: Writing Jenkinsfile, CI pipeline concepts.
+
+8. Blue/Green Deployment Demo
+
+Goal: Deploy two versions of an app (blue and green) on Kubernetes.
+
+Pipeline: Jenkins switches traffic between versions.
+
+Key Tools: Docker, Kubernetes, Jenkins.
+
+Focus: Basic deployment strategies.
+
+9. Kubernetes Rolling Update Demo
+
+Goal: Simple web app that shows version number; demonstrate rolling updates.
+
+Pipeline: Jenkins automates deployment and versioning.
+
+Key Tools: Docker, Kubernetes, Jenkins.
+
+Focus: Rolling updates & version control.
+
+10. Jenkins + GitHub Integration (Build on Push)
+
+Goal: Connect GitHub repo → Jenkins → build Docker image on each commit.
+
+Key Tools: Jenkins, GitHub, Docker, Kubernetes.
+
+Focus: Automating triggers and CI integration.
+
+11. Deploying a Static Website on Kubernetes
+
+Goal: Host a static HTML site using Nginx container.
+
+Pipeline: Jenkins builds container, applies deployment YAML.
+
+Key Tools: HTML/CSS, Nginx, Docker, Kubernetes, Jenkins.
+
+Focus: Basic deployment pipeline.
+
+12. Python Calculator Microservice
+
+Goal: Simple API performing add/sub/mul/div.
+
+Pipeline: Jenkins builds and deploys.
+
+Key Tools: Python, Flask, Docker, Kubernetes, Jenkins.
+
+Focus: Understanding API → container → k8s workflow.
+
+13. Simple ToDo App (Frontend + Backend)
+
+Goal: Full-stack ToDo app (React + Node API).
+
+Pipeline: Jenkins builds frontend/backend images and deploys both.
+
+Key Tools: React, Node.js, Docker, Kubernetes, Jenkins.
+
+Focus: Two-tier app deployment.
+
+14. Simple Database Connection (Node + MySQL)
+
+Goal: Node.js app connects to MySQL running in another pod.
+
+Pipeline: Jenkins builds and deploys both containers.
+
+Key Tools: Node.js, MySQL, Docker, Kubernetes, Jenkins.
+
+Focus: Multi-container deployment + Service networking.
+
+15. Multi-Environment Deployment (Dev & Prod)
+
+Goal: Same app deployed in two namespaces (dev, prod).
+
+Pipeline: Jenkins parameterized job to choose target environment.
+
+Key Tools: Docker, Kubernetes, Jenkins.
+
+Focus: Environment-based deployment management.
+
+16. Simple Jenkins Pipeline with Automated Tests
+
+Goal: Add unit tests before building Docker image.
+
+Tools: Python (pytest) or Node.js (jest), Docker, Jenkins.
+
+Focus: Integrating tests into CI/CD pipeline.
+
+17. Kubernetes CronJob Demo
+
+Goal: Build a simple container that runs every minute and logs a message.
+
+Pipeline: Jenkins builds and deploys the CronJob.
+
+Key Tools: Docker, Kubernetes (CronJob), Jenkins.
+
+Focus: Scheduling and automation basics.
+
+18. ConfigMap and Secret Usage Demo
+
+Goal: Deploy app that reads environment variables from ConfigMap/Secret.
+
+Pipeline: Jenkins applies both YAMLs automatically.
+
+Key Tools: Docker, Kubernetes, Jenkins.
+
+Focus: Managing configuration securely (conceptually, not scanning).
+
+19. Simple REST API with Kubernetes Service & Ingress
+
+Goal: Deploy a REST API and expose it through Ingress.
+
+Pipeline: Jenkins builds and applies manifests.
+
+Key Tools: Docker, Kubernetes, Jenkins, Ingress Controller.
+
+Focus: External access setup.
+
+20. Mini E-Commerce Prototype (Basic Version)
+
+Goal: Tiny “shop” app — list products, simple HTML interface.
+
+Pipeline: Jenkins CI/CD for build and deploy.
+
+Key Tools: Node.js/Flask, Docker, Kubernetes, Jenkins.
+
+Focus: Capstone beginner project combining CI/CD, containers, and k8s.

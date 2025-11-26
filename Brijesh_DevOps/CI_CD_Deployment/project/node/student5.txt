@@ -1,0 +1,22 @@
+Repo name: node_time_student5
+
+Task Description:
+
+Node.js app prints current server time and message:
+“Current time from Student 5: <time>”
+
+Runs on port 7000.
+
+Docker Compose exposes port 7000.
+
+Jenkins automates build & run.
+
+Marks (out of 5):
+
+Criteria	Marks
+Time output correct	1
+Dockerfile builds image	1
+Compose runs successfully	1
+Jenkins automation works	1
+Browser output verified	1
+Total	5

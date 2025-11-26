@@ -1,0 +1,839 @@
+@media only screen and (max-width: 575px) {
+
+    .navbar-brand {
+        font-family: "Bakbak One", sans-serif;
+        color: white !important;
+        font-size: 25px !important;
+    }
+
+    .lft-clm h4 {
+        font-size: 25px;
+        font-weight: 700;
+    }
+
+    h5 {
+        font-size: 20px !important;
+    }
+
+    p {
+        font-size: 16px !important;
+    }
+
+    .eclips-pera {
+        margin-top: 6%;
+    }
+
+    .new-carsbtn {
+        padding: 7px 16px;
+        font-size: 16px;
+    }
+
+    .eclipsperaaec {
+        width: 100%;
+    }
+
+    .navbar-collapse {
+        animation-name: navbaranimate;
+        animation-duration: 1s;
+    }
+
+    @keyframes navbaranimate {
+        from {
+            transform: translatey(-520px);
+        }
+
+        to {
+            transform: translatey(0px);
+        }
+        
+    }
+
+}
+
+@media only screen and (max-width: 767px) {
+
+    .navbar-brand {
+        animation-name: logoup;
+        animation-duration: 1s;
+    }
+
+    @keyframes logoup {
+        from {
+            transform: translatey(-60px);
+        }
+
+        to {
+            transform: translatey(0px);
+        }
+    }
+
+    .new-car-section-rw .slick-prev,
+    .slick-next {
+        display: none !important;
+    }
+
+    .sldr-two .slick-prev,
+    .slick-next {
+        display: none !important;
+    }
+
+    .pjsn-img {
+        position: absolute;
+        right: 55%;
+        top: 38%;
+        width: 46%;
+    }
+
+    .pjsn-one-img {
+        width: 70%;
+    }
+
+    .image-clm-start {
+        position: relative;
+        margin-bottom: 5%;
+        margin-top: 5%;
+    }
+
+    .book-appoimnt {
+        background: url(../image/book-appoimnt.png) no-repeat;
+        background-size: cover;
+        border-radius: 18px;
+        position: relative;
+        top: 15px;
+    }
+
+
+    .cpcity .row .col-md-6 {
+        padding: 0% !important;
+        width: 50%;
+    }
+
+    .new-car-section-rw .col-md-4,
+    .rights-reserved {
+        padding: 10px !important;
+    }
+
+    .support-main-cnctr {
+        margin-top: 2%;
+    }
+
+    .new-car-section h5 {
+        margin-bottom: 1%;
+    }
+
+    .navbar-collapse {
+        background: #000000d1;
+        padding: 7%;
+        margin-top: 1%;
+    }
+
+    .nav-item {
+        width: 90%;
+        text-align: center;
+    }
+
+    .navbar-toggler {
+        box-shadow: none !important;
+        animation-name: togglelft;
+        animation-duration: 1s;
+    }
+
+    @keyframes togglelft {
+        from {
+            transform: translateX(60px);
+        }
+
+        to {
+            transform: translateX(0px);
+        }
+    }
+
+    .eclipsperaaec {
+        width: 100%;
+    }
+
+    .new-carsbtn {
+        padding: 6px 14px;
+        font-size: 16px;
+        margin-top: 0%;
+    }
+
+    .provide-bst-srvic {
+        margin-top: 13%;
+        margin-bottom: 6%;
+        margin-left: 0%;
+        text-align: center;
+    }
+
+    .lft-clm h4 {
+        font-size: 26px;
+        font-weight: 700;
+    }
+
+    .new-carsbtn-two {
+        border: none;
+        outline: none;
+        background: transparent;
+        border: 2px solid white;
+        padding: 5px 12px;
+        font-size: 16px;
+        color: white;
+        padding-bottom: 5px;
+    }    
+
+    .provide-bst-srvic p {
+        width: 90%;
+        font-size: 18px;
+        font-weight: 400;
+        margin: auto;
+        margin-top: 2%;
+    }
+
+    .provide-bst-srvic .new-carsbtn {
+        margin-top: 4%;
+    }
+
+    .main-crt-review h5 {
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    /* =========== About Us page start ========== */
+
+    /* ==== hero sec start ==== */
+
+    .about-hero-cncnt {
+        margin-top: 30%;
+        margin-bottom: 30%;
+    }
+
+    .about-main {
+        background-size: cover;
+        background-position: right;
+    }
+
+    /* ==== hero sec End ==== */
+
+    /* ==== our experience start ==== */
+
+    .our-experience-pera,
+    .rights-reserved hr {
+        width: 100%;
+        margin: auto !important;
+    }
+
+    .our-experience {
+        text-align: center;
+        margin-top: 4%;
+    }
+
+    /* ==== our experience End ==== */
+
+    /* ==== company value start ==== */
+
+    .company-value-rw {
+        width: 100%;
+        background: url(../image/about-bg-car.png) no-repeat;
+        background-size: cover;
+        z-index: 1;
+        margin: auto !important;
+        background-position: top;
+    }
+
+    /* ==== company value End ==== */
+
+    /* ==== provide best service start ==== */
+
+    .provide-besr-srvic .provide-bst-srvic {
+        margin-left: 10px;
+        margin-top: 8%;
+        margin-bottom: 7%;
+    }
+
+    .book-appoimnt .provide-bst-srvic {
+        margin-left: 0%;
+        margin-top: 8%;
+        margin-bottom: 4%;
+    }
+
+    .provide-bst-srvic-sec {
+        margin-left: 0%;
+    }
+
+    /* ==== provide best service end ==== */
+
+    /* ==== supercar Fleet section start ==== */
+
+    .cstmcrd {
+        margin-bottom: 5%;
+    }
+
+    /* ==== supercar Fleet section End ==== */
+
+    /* ==== follow us section start ==== */
+
+    .follow-us h5 {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 5% !important;
+    }
+
+    .icon-social {
+        margin-top: 10px;
+        margin-bottom: 0px;
+    }
+
+    /* ==== follow us section End ==== */
+
+    /* ===== Trusted by our customers start ====  */
+
+    .Trusted-by-our-customers-body {
+        padding: 16px 16px !important;
+        background: #F8F8F8;
+    }
+
+    .tbocs-hed {
+        margin-bottom: 4% !important;
+    }
+
+
+    /* ===== Trusted by our customers End ====  */
+
+    /* ==== footer ( rights-reserved ) start ==== */
+
+    .rights-reserved {
+        text-align: center;
+        margin-top: 5%;
+    }
+
+    /* ==== footer ( rights-reserved ) End ==== */
+
+    /* ========== About us page End ========== */
+
+    /* ========== Buy New Car section Start =========== */
+
+    .slct-one,
+    .slct-two,
+    .byoldcr {
+        width: 100%;
+    }
+
+    .slct-two,
+    .company-and-rate {
+        margin-top: 6%;
+    }
+
+    .bynwcr-rwmn .col-md-4 {
+        padding: 10px;
+    }
+
+    /* ========== Buy New Car section End =========== */
+
+    /* ========== Buy used Car details section start =========== */
+
+    .car-dtls-sldr .slick-prev,
+    .slick-next {
+        display: none !important;
+    }
+
+    .Specifications-tbl {
+        width: 100% !important;
+        margin: auto !important;
+        margin-top: 2% !important;
+    }
+
+    /* ========== Buy used Car details section End =========== */
+
+    /* ==== FAQ section start ==== */
+
+    .faq-set {
+        width: 90%;
+        margin: auto;
+    }
+
+    .faq-main h5 {
+        padding-top: 3%;
+        padding-bottom: 2%;
+    }
+
+    /* ==== FAQ section End ==== */
+
+    /* ========== sell section start ========== */
+
+    .fill-details-cntc-form {
+        padding: 13px 0px 13px 25px;
+        font-size: 16px;
+        border: 1px solid #989898;
+        border-radius: 10px;
+        outline: none;
+        width: 100% !important;
+    }
+
+    .details-fill .row {
+        width: 100%;
+        margin: auto !important;
+        margin-top: 1% !important;
+    }
+
+    .details-fill form .row .col-md-6:nth-child(2) {
+        margin-top: 2%;
+    }
+
+    .details-submit-btn-cr {
+        background: #05423B;
+        border: none;
+        outline: none;
+        color: white;
+        font-weight: 700;
+        font-size: 24px;
+        padding: 8px 94px;
+        border-radius: 8px;
+        margin-top: 2%;
+    }
+
+    .sell-mn-cntnr-mn h5 {
+        padding-top: 4%;
+        margin-bottom: 0% !important;
+        padding-bottom: 4%;
+    }
+
+    .details-fill h5 {
+        font-size: 24px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 4%;
+        margin-top: 5%;
+    }
+
+    .sellcnctpera {
+        width: 90%;
+    }
+
+    /* ========== sell section End ========== */
+
+    /* <!-- ==== rspns evlstn section start ==== --> */
+
+    .rspns-evlstn {
+        width: 100%;
+        background: url(../image/about-bg-car.png) no-repeat;
+        background-size: cover;
+        padding: 2%;
+        position: relative;
+        z-index: 1;
+        margin: auto !important;
+    }
+
+    /* <!-- ==== rspns evlstn section End ==== --> */
+
+    /* ================ our services section Start =============== */
+
+    .car-servicing-main p,
+    .financial-services-mn-cnctnt p {
+        font-size: 28px;
+        gap: 0px;
+        margin-bottom: 0;
+        flex-direction: column;
+        text-align: center;
+        margin: auto;
+    }
+
+    .numbric {
+        font-size: 65px;
+    }
+
+    .car-servicing-main-bg::before,
+    .financial-services-main-bg::before,
+    .WarrantyCoverage-main-bg::before,
+    .vehicle-insurance-main::before {
+        background-size: 100% 100%;
+    }
+
+    .car-servicing-main-bg .row,
+    .financial-services-main-bg .row,
+    .WarrantyCoverage-main-bg .row,
+    .vehicle-insurance-main .row {
+        width: 100%;
+        margin: auto !important;
+        padding: 0% !important;
+    }
+
+    .WarrantyCoverage-main-bg .row .col-md-6 {
+        padding: 0% !important;
+    }
+
+    .warrantycover-part {
+        justify-content: space-around;
+        gap: 0px;
+    }
+
+    .vehicle-insurance-main {
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* ================ our services section End =============== */
+
+    /* =============== contact us page start =============== */
+
+    .contact-form-main {
+        margin-top: -18%;
+        padding-bottom: 5%;
+    }
+
+    .btn-mbscen {
+        padding: 8px 65px;
+    }
+
+    .book-btn .nav-link {
+        padding: .5rem 1rem !important;
+    }
+
+    .details-fill .row {
+        margin-top: 2% !important;
+    }
+
+    .capcha-section {
+        width: fit-content;
+        margin: auto;
+        margin-top: 5%;
+        margin-bottom: 2%;
+    }
+
+    .provide-bst-srvic h5 {
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .call-image {
+        width: 105px;
+        height: 105px;
+    }
+
+    /* =============== contact us page End =============== */
+
+
+    .cntant-flxcntainer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .new-car-sec-pera {
+        width: 90%;
+        margin: auto;
+    }
+
+    .respo {
+        margin-bottom: 30%;
+    }
+
+    .effct-crd {
+        border-bottom-left-radius: 10px;
+    }
+
+    .ftr-ul {
+        padding-left: 1rem !important;
+        line-height: 2;
+        margin-top: 3%;
+    }
+
+    .ftr-lstsction {
+        margin-top: 5%;
+    }
+
+    .eclips-pera {
+        font-weight: 500;
+        color: white;
+        margin-top: 5%;
+    }
+
+    h5 {
+        font-size: 20px !important;
+    }
+
+    p {
+        font-size: 16px !important;
+    }
+
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+
+    .l-gscreen {
+        margin-top: 3% !important;
+    }
+
+    .new-car-section-rw .slick-prev {
+        left: 40% !important;
+        z-index: 4;
+        top: 102% !important;
+        width: 50px !important;
+        height: 50px !important;
+    }
+
+    .new-car-section-rw .slick-next {
+        right: 43% !important;
+        top: 102% !important;
+        width: 50px !important;
+        height: 50px !important;
+    }
+
+    .eclips-pera {
+        font-size: 17px;
+        font-weight: 500;
+        color: white;
+        margin-top: 6%;
+    }
+
+    .new-carsbtn {
+        background: #2E9A8E;
+        color: white;
+        border: none;
+        outline: none;
+        padding: 7px 14px;
+        font-size: 16px;
+    }
+
+    .eclipsperaaec {
+        width: 85%;
+    }
+
+    .ftr-ul {
+        padding-left: 1rem !important;
+        line-height: 2;
+        margin-top: 2%;
+    }
+
+    .ftr-lstsction {
+        margin-top: 4%;
+    }
+
+    .rights-reserved hr {
+        width: 60%;
+        margin: auto;
+    }
+
+    .provide-besr-srvic .provide-bst-srvic {
+        margin-top: 13%;
+        margin-bottom: 13%;
+        margin-left: 0%;
+    }
+
+    .provide-besr-srvic .row {
+        width: 95%;
+        margin: auto !important;
+    }
+
+    .pjsn-one-img {
+        width: 85%;
+    }
+
+    .image-clm-start {
+        position: relative;
+        top: 6%;
+        margin-bottom: 10%;
+        left: 7%;
+    }
+
+    .new-carsbtn-three {
+        background: #05423B;
+        color: white;
+        border: none;
+        outline: none;
+        padding: 10px 32px;
+        font-size: 18px;
+        margin-top: 2%;
+    }
+
+    .Supercar-Fleet p {
+        color: white;
+        text-align: center;
+        font-size: 18px;
+        width: 66%;
+        margin: auto;
+    }
+
+    .new-car-sec-pera {
+        width: 68%;
+        margin: auto;
+    }
+
+    .pjsn-img {
+        position: absolute;
+        right: 65%;
+        top: 36%;
+        width: 60%;
+    }
+
+    .cntant-flxcntainer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .new-car-sec-pera {
+        width: 68%;
+        margin: auto;
+    }
+
+    .effct-crd {
+        flex: 1 1 auto;
+        padding: 1rem 1rem;
+        position: absolute;
+        bottom: 0;
+        background: linear-gradient(333deg, rgba(252, 0, 0, 0) 6%, rgba(0, 0, 0, 1) 100%) !important;
+        width: 100%;
+        padding: 5px !important;
+        border-bottom-left-radius: 12px;
+    }
+
+    .new-carsbtn-two {
+        border: none;
+        outline: none;
+        background: transparent;
+        border: 2px solid white;
+        padding: 4px 12px;
+        font-size: 18px;
+        color: white;
+        padding-bottom: 5px;
+    }
+
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1024px) {
+
+    .cntant-flxcntainer {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+    }
+
+    .new-car-sec-pera {
+        width: 50%;
+        margin: auto;
+    }
+
+    .pjsn-img {
+        position: absolute;
+        right: 49%;
+        top: 41%;
+        width: 42%;
+    }
+
+    .pjsn-one-img {
+        width: 65%;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-link {
+        padding-right: .5rem;
+        padding-left: .5rem;
+        font-size: 10px;
+    }
+
+    .mnnvbr-ul {
+        align-items: center;
+        gap: 4px;
+    }
+
+}
+
+@media only screen and (min-width: 1025px) and (max-width: 1240px) {
+
+    .navbar-expand-lg .navbar-nav .nav-link {
+        font-size: 11px;
+    }
+
+    .mnnvbr-ul {
+        align-items: center;
+        gap: 5px;
+    }
+
+    .pjsn-img {
+        position: absolute;
+        right: 48%;
+        top: 33%;
+        width: 52%;
+    }
+
+    .pjsn-one-img {
+        width: 70%;
+    }
+
+    .effct-crd {
+        flex: 1 1 auto;
+        padding: 1rem 1rem;
+        position: absolute;
+        bottom: 0;
+        background: linear-gradient(333deg, rgba(252, 0, 0, 0) 6%, rgba(0, 0, 0, 1) 100%) !important;
+        width: 100%;
+        padding: 5px !important;
+        border-bottom-left-radius: 8px;
+    }
+
+    .new-car-sec-pera {
+        width: 70%;
+        margin: auto;
+    }
+
+    .new-carsbtn-two {
+        border: none;
+        outline: none;
+        background: transparent;
+        border: 2px solid white;
+        padding: 6px 12px;
+        font-size: 18px;
+        color: white;
+        padding-bottom: 6px;
+    }
+
+}
+
+@media only screen and (min-width: 1241px) and (max-width: 1500px) {
+
+    .navbar-expand-lg .navbar-nav .nav-link {
+        font-size: 14px;
+    }
+
+    .mnnvbr-ul {
+        align-items: center;
+    }
+
+    .pjsn-img {
+        position: absolute;
+        right: 60%;
+        top: 40%;
+        width: 54%;
+    }
+
+    .pjsn-one-img {
+        width: 80%;
+    }
+
+    .effct-crd {
+        flex: 1 1 auto;
+        padding: 1rem 1rem;
+        position: absolute;
+        bottom: 0;
+        background: linear-gradient(333deg, rgba(252, 0, 0, 0) 6%, rgba(0, 0, 0, 1) 100%) !important;
+        width: 100%;
+        padding: 5px !important;
+        border-bottom-left-radius: 10px;
+    }
+
+    .new-car-sec-pera {
+        width: 65%;
+        margin: auto;
+    }
+
+    .new-carsbtn-two {
+        border: none;
+        outline: none;
+        background: transparent;
+        border: 2px solid white;
+        padding: 6px 12px;
+        font-size: 18px;
+        color: white;
+        padding-bottom: 6px;
+    }
+
+}

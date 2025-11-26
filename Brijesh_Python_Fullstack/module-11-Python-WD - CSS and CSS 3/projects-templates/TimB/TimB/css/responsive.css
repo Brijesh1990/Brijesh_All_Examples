@@ -1,0 +1,651 @@
+@media screen and (min-width:1241px) and (max-width:1500px)
+{
+	/* Home page */ 
+	.container{padding: 0 15px}
+	.uw-voor-main .text-content h2,
+	.transformeer-main .main-content-one h1,
+	.lees-meer-main .big-text h1{font-size: 64px;line-height: 54px;}
+	.lees-meer-main .big-text .right-part{padding-left: 70px;padding-right: 10px}
+	.lees-meer-main .first-image{max-width: 30%;}
+	.lees-meer-main .last-image{max-width: 33%;right: 8%;bottom: -25%;}
+	.transformeer-main{padding: 120px 0 90px;}
+	.lees-meer-main{padding: 80px 0 130px}
+	.smakbird-bannerheadingtext-mn h1{font-size: 52px;}
+	.header-nav-menu-popup-main ul li a{font-size: 40px}
+	.top-section .header-logo-img img{width: 90px}
+	.second-section .boxes-section h2{font-size: 44px;margin-bottom: 50px;}
+	.second-section .box h3{font-size: 32px;}
+	.second-section .box img{max-height: 480px}
+	.second-section .boxes-section{padding: 60px 0}
+	.transformeer-main .main-content-two .box a{font-size: 26px;padding: 20px 0}
+	.transformeer-main .main-content-two .box a:hover i{transform: translateX(15px);}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 45px}
+	.interesse-head h1{font-size: 70px;}
+	.second-section .box p{font-size: 20px}
+	.vw-sld-mn{margin-left: -31%}
+	.vw-voor-contant h2{font-size: 28px;}
+	.vw-voor-sldone-mns{margin: 0px 15px}
+	.footer-main .footer-part .logo-area img{width: 45%;}
+	.footer-main .footer-part{padding: 80px 0}
+	.uw-voor-main{padding: 75px 0}
+	.interesse-sec-main{padding: 70px 0px}
+	.diensten-page-sec-two .projecten-image img{height: auto;}
+
+	/* Over one */
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -35%}
+
+	/* werkwijze */
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.mn-werkw-secmn{max-width: 1140px}
+	.opmenten-sec-mn-one{max-width: 1100px;}
+	.opmenten-sec-mn-one.two{margin-top: -100px;max-width: 1100px;}
+	.opmentten-img-sec{width: 43%}
+	.update-devlopment-section .projecton-head-mn{padding-left: 25px}
+}
+
+@media screen and (min-width:1025px) and (max-width:1240px)
+{
+	/* Home page */ 
+	.container{padding: 0 15px}
+	.uw-voor-main .text-content h2,
+	.transformeer-main .main-content-one h1,
+	.lees-meer-main .big-text h1{font-size: 58px;line-height: 50px;}
+	.lees-meer-main .big-text .right-part{padding-left: 50px;padding-right: 10px}
+	.lees-meer-main .first-image{max-width: 30%;}
+	.lees-meer-main .last-image{max-width: 33%;right: 8%;bottom: -25%;}
+	.transformeer-main{padding: 120px 0 90px;}
+	.lees-meer-main{padding: 80px 0 120px}
+	.smakbird-bannerheadingtext-mn h1{font-size: 48px;}
+	.header-nav-menu-popup-main ul li a{font-size: 37px}
+	.top-section .header-logo-img img{width: 90px}
+	.second-section .boxes-section h2{font-size: 40px;margin-bottom: 50px;}
+	.second-section .box h3{font-size: 28px;}
+	.second-section .box img{max-height: 480px}
+	.second-section .boxes-section{padding: 60px 0 40px}
+	.transformeer-main .main-content-two .box a{font-size: 23px;padding: 20px 0}
+	.transformeer-main .main-content-two .box a:hover i{transform: translateX(15px);}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 40px}
+	.projecton-head-mn p{font-size: 18px;}
+	.interesse-head h1{font-size: 65px;}
+	.interesse-head P,
+	.second-section .box p{font-size: 18px}
+	.vw-sld-mn{margin-left: -29%}
+	.vw-voor-contant h2{font-size: 23px;margin-top: 20px}
+	.vw-voor-contant p{font-size: 18px;line-height: 27px;}
+	.vw-voor-sldone-mns{margin: 0px 10px}
+	.footer-main .footer-part .logo-area img{width: 45%;}
+	.footer-main .footer-part{padding: 70px 0}
+	.uw-voor-main{padding: 85px 0}
+	.interesse-sec-main{padding: 70px 0px}
+	.banner-section-main-one img{min-height: 600px;}
+	.second-section .simple-text p{font-size: 18px;}
+	.lees-meer-main .big-text{align-items: flex-start;}
+	.transformeer-main .main-content-two{margin-top: 120px}
+	.transformeer-main .main-content-one p{font-size: 18px;margin: 20px 0 40px}
+	.diensten-page-sec-two .projecten-image img{height: auto;}
+	.footer-main .footer-part .box ul li a,
+	.footer-main .footer-part .box.location-box p, 
+	.footer-main .footer-part .box.location-box p a{font-size: 16px}
+	.footer-main .footer-part .box h3{font-size: 18px;}
+	.footer-main .footer-part .box.location-box .social-icons a i{font-size: 25px;}
+	.footer-main .footer-copy{padding: 17px 0}
+
+	/* Over one */
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 42px;}
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -35%}
+	.over-one-pg-mn-meer.lees-meer-main{padding: 80px 0 160px}
+	.transformeer-main-over{padding: 140px 0 90px}
+	.over-one-transformeer{padding: 160px 0 90px}
+
+	/* werkwijze */
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.mn-werkw-secmn{max-width: 940px}
+	.opmenten-sec-mn-one{max-width: 1000px;}
+	.opmenten-sec-mn-one.two{margin-top: -70px;max-width: 1000px}
+	.opmentten-img-sec{width: 43%}
+	.update-devlopment-section .projecton-head-mn{padding-left: 25px}
+	.opmentten-text-first h1,
+	.update-devlopment-section .projecton-head-mn h1,
+	.diensten-text-count-mn h1{font-size: 40px;line-height: 40px}
+	.update-devlopment-section .projecton-head-mn h1,
+	.opmentten-text-first h1{margin-bottom: 15px}
+	.opmenten-section-main.sectn-sec-mn{padding: 90px 0px 140px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two{margin-top: -26px}
+
+	/* projecten */
+	.onze-mrkn-head h1{margin-bottom: 50px}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main .img-one img{max-width: 80%;margin: auto;}
+}
+
+@media screen and (min-width:992px) and (max-width:1024px)
+{
+	/* Home page */ 
+	.container{padding: 0 15px}
+	.uw-voor-main .text-content h2,
+	.transformeer-main .main-content-one h1,
+	.lees-meer-main .big-text h1{font-size: 54px;line-height: 48px;}
+	.lees-meer-main .big-text .right-part{padding-left: 50px;padding-right: 10px}
+	.lees-meer-main .first-image{max-width: 30%;}
+	.lees-meer-main .last-image{max-width: 33%;right: 8%;bottom: -25%;}
+	.transformeer-main{padding: 120px 0 90px;}
+	.lees-meer-main{padding: 80px 0 120px}
+	.smakbird-bannerheadingtext-mn h1{font-size: 48px;}
+	.header-nav-menu-popup-main ul li a{font-size: 37px}
+	.top-section .header-logo-img img{width: 90px}
+	.second-section .boxes-section h2{font-size: 40px;margin-bottom: 50px;}
+	.second-section .box h3{font-size: 28px;}
+	.second-section .box img{max-height: 480px}
+	.second-section .boxes-section{padding: 60px 0 40px}
+	.transformeer-main .main-content-two .box a{font-size: 23px;padding: 20px 0}
+	.transformeer-main .main-content-two .box a:hover i{transform: translateX(15px);}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 40px}
+	.projecton-head-mn p{font-size: 18px;}
+	.interesse-head h1{font-size: 65px;}
+	.interesse-head P,
+	.second-section .box p{font-size: 18px}
+	.vw-sld-mn{left: -220px;height: fit-content;padding-bottom: 90px}
+	.vw-voor-contant h2{font-size: 24px;}
+	.uw-voor-main .col-lg-7{width: 61.333333%}
+	.vw-voor-sldone-mns{margin: 0px 10px}
+	.footer-main .footer-part .logo-area img{width: 45%;}
+	.footer-main .footer-part{padding: 70px 0}
+	.uw-voor-main{padding: 85px 0}
+	.interesse-sec-main{padding: 70px 0px}
+	.banner-section-main-one img{min-height: 600px;}
+	.second-section .simple-text p{font-size: 18px;}
+	.lees-meer-main .big-text{align-items: flex-start;left: 15%}
+	.transformeer-main .main-content-two{margin-top: 120px}
+	.transformeer-main .main-content-one p{font-size: 18px;margin: 20px 0 40px}
+	.diensten-page-sec-two .projecten-image img{height: auto;}
+	.footer-main .footer-part .box ul li a,
+	.footer-main .footer-part .box.location-box p, 
+	.footer-main .footer-part .box.location-box p a{font-size: 16px}
+	.footer-main .footer-part .box h3{font-size: 18px;}
+	.footer-main .footer-part .box.location-box .social-icons a i{font-size: 25px;}
+	.footer-main .footer-copy{padding: 17px 0}
+	.linkedin-text h6{font-size: 12px}
+	.second-section .col-lg-4{padding: 0 14px;}
+	.vw-voor-contant p,
+	.pgdtls-p p{font-size: 17px;}
+	.uw-voor-sld-sec-mn .slick-prev,
+	.uw-voor-sld-sec-mn .slick-next{width: 25px;background-size: contain;background-repeat: no-repeat;height: 25px;}
+	.top-section.changeclr .header-main-mnbr{padding: 20px 0}
+	.toggle{height: 40px;width: 40px;}
+	.toggle span:nth-child(2){height: 3px;transform: translateY(-10px)}
+	.toggle span:nth-child(1){width: 30px;height: 3px;}
+	.toggle span:nth-child(3){width: 20px;height: 3px;transform: translateY(10px)}
+
+	/* Over one */
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 42px;}
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -35%}
+	.over-one-pg-mn-meer.lees-meer-main{padding: 80px 0 160px}
+	.transformeer-main-over{padding: 140px 0 90px}
+
+	/* werkwijze */
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.mn-werkw-secmn{max-width: 940px}
+	.opmenten-sec-mn-one{max-width: 940px;}
+	.opmenten-sec-mn-one.two{margin-top: -30px;max-width: 940px}
+	.opmentten-img-sec{width: 43%}
+	.update-devlopment-section .projecton-head-mn{padding-left: 5px}
+	.opmentten-text-first h1,
+	.update-devlopment-section .projecton-head-mn h1,
+	.diensten-text-count-mn h1{font-size: 40px;line-height: 40px}
+	.update-devlopment-section .projecton-head-mn h1,
+	.opmentten-text-first h1{margin-bottom: 15px}
+	.opmenten-section-main.sectn-sec-mn{padding: 90px 0px 140px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two{margin-top: -26px}
+
+	/* projecten */
+	.onze-mrkn-head h1{margin-bottom: 50px}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main .img-one img{max-width: 80%;margin: auto;}
+}
+
+@media screen and (min-width:768px) and (max-width:991px)
+{
+	/* Home page */ 
+	.container{padding: 0 15px}
+	.uw-voor-main .text-content h2,
+	.transformeer-main .main-content-one h1,
+	.lees-meer-main .big-text h1{font-size: 44px;line-height: 38px;}
+	.lees-meer-main .big-text .right-part{padding-left: 50px;padding-right: 10px}
+	.lees-meer-main .first-image{max-width: 30%;}
+	.lees-meer-main .last-image{max-width: 33%;right: 8%;bottom: -25%;}
+	.transformeer-main{padding: 80px 0 60px;}
+	.lees-meer-main{padding: 80px 0 120px}
+	.smakbird-bannerheadingtext-mn h1{font-size: 42px;}
+	.header-nav-menu-popup-main ul li a{font-size: 37px;position: relative;}
+	.top-section .header-logo-img img{width: 90px}
+	.second-section .boxes-section h2{font-size: 30px;margin-bottom: 40px;}
+	.second-section .box h3{font-size: 24px;}
+	.second-section .box img{max-height: 480px}
+	.second-section .boxes-section{padding: 60px 0 40px}
+	.transformeer-main .main-content-two .box a{font-size: 20px;padding: 17px 0}
+	.transformeer-main .main-content-two .box a:hover i{transform: translateX(15px);}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 36px}
+	.projecton-head-mn p{font-size: 18px;}
+	.interesse-head h1{font-size: 60px;}
+	.interesse-head P{font-size: 18px}
+	.second-section .box p{font-size: 16px;padding: 0 0px 12px}
+	.vw-sld-mn{left: -23%;height: fit-content;padding-bottom: 90px}
+	.vw-voor-contant h2{font-size: 28px;}
+	.vw-voor-sldone-mns{margin: 0px 12px}
+	.footer-main .footer-part .logo-area img{width: 110px;}
+	.footer-main .footer-part{padding: 40px 0}
+	.uw-voor-main{padding: 85px 0}
+	.interesse-sec-main{padding: 70px 0px}
+	.banner-section-main-one img{min-height: 600px;}
+	.second-section .simple-text p{font-size: 18px;}
+	.lees-meer-main .big-text{align-items: flex-start;left: 10%}
+	.transformeer-main .main-content-two{margin-top: 120px}
+	.transformeer-main .main-content-one p{font-size: 18px;margin: 18px 0 28px}
+	.diensten-page-sec-two .projecten-image img{height: auto;}
+	.footer-main .footer-copy{padding: 17px 0}
+	.linkedin-text h6{font-size: 12px}
+	.second-section .col-lg-4{padding: 0 8px;}
+	.vw-voor-contant p{font-size: 18px;line-height: 29px}
+	.pgdtls-p p{font-size: 17px;}
+	.uw-voor-sld-sec-mn .slick-prev,
+	.uw-voor-sld-sec-mn .slick-next{width: 20px;background-size: contain;background-repeat: no-repeat;height: 25px;}
+	.top-section.changeclr .header-main-mnbr{padding: 20px 0}
+	.toggle{height: 40px;width: 40px;}
+	.toggle span:nth-child(2){height: 3px;transform: translateY(-10px)}
+	.toggle span:nth-child(1){width: 30px;height: 3px;}
+	.toggle span:nth-child(3){width: 20px;height: 3px;transform: translateY(10px)}
+	.second-section .box .text.heading{height: 70px;bottom: 9%;}
+	.second-section .box .text{height: 330px;}
+	.second-section{padding: 50px 0;}
+	.lees-meer-main .big-text .right-part p{font-size: 16px;line-height: 26px;}
+	.transformeer-main .main-content-one a{margin-top: 30px}
+	.transformeer-main .main-content-two .box a i{padding-left: 10px}
+	.diensten-page-sec-two{padding: 60px 0px}
+	.projecton-head-mn{padding: 0}
+	.cnct-itp input{font-size: 18px;}
+	.row.interesse-form-main{margin-top: 45px}
+	.uw-voor-main .text-content p{font-size: 18px;line-height: 29px}
+	.uw-voor-sld-sec-mn .slick-dots li{padding: 10px 0}
+	.footer-main .footer-part .box{padding: 15px 0}
+	.footer-main .footer-copy a{margin-left: 40px}
+	.linkedin-text{right: 30px}
+
+	/* Over one */
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 36px;}
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -39%}
+	.over-one-pg-mn-meer.lees-meer-main{padding: 80px 0 160px}
+	.transformeer-main-over{padding: 140px 0 90px}
+	.uw-voor-main .container{width: 90%}
+	.uw-voor-main .col-lg-4{width: 37.333333%}
+	.transformeer-main.over-one-transformeer{padding: 120px 0 60px}
+	.over-one-pg-mn-meer.lees-meer-main .big-text{left: 15%}
+
+	/* werkwijze */
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.mn-werkw-secmn{max-width: 90%;}
+	.opmenten-sec-mn-one{max-width: 90%;}
+	.opmenten-sec-mn-one.two{margin-top: -30px;max-width: 90%;}
+	.opmentten-img-sec{width: 43%}
+	.update-devlopment-section .projecton-head-mn{padding-left: 5px}
+	.opmentten-text-first h1,
+	.update-devlopment-section .projecton-head-mn h1,
+	.diensten-text-count-mn h1{font-size: 40px;line-height: 40px}
+	.update-devlopment-section .projecton-head-mn h1,
+	.opmentten-text-first h1{margin-bottom: 15px}
+	.opmenten-section-main.sectn-sec-mn{padding: 100px 0px 100px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two{margin-top:100px}
+	.smakbird-bannerheadingtext-mn p{font-size: 18px;}
+
+	/* projecten */
+	.onze-mrkn-head h1{margin-bottom: 50px}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main .img-one img{max-width: 80%;margin: auto;}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec{padding: 60px 0px}
+}
+
+@media (max-width: 767px)
+{
+	/* Home page */ 
+	.container{padding: 0 28px}
+	.uw-voor-main .text-content h2{font-size: 50px;line-height: 60px}
+	.transformeer-main .main-content-one h1,
+	.lees-meer-main .big-text h1{font-size: 44px;line-height: 40px;}
+	.lees-meer-main .big-text .right-part{width: 100%;max-width: 100%;padding: 50px 28px 0}
+	.lees-meer-main .big-text .left-part{position: absolute;top: 20%;right: 20%}
+	.lees-meer-main .first-image{max-width: 53%;}
+	.lees-meer-main .first-image img{width: 100%;height: auto;}
+	.lees-meer-main .last-image{max-width: 500px;right: 0;bottom: -25%;left: 0;width: fit-content;margin: auto;}
+	.transformeer-main{padding: 25rem 0 12rem;position: relative;}
+	.lees-meer-main{padding: 80px 0 23rem}
+	.smakbird-bannerheadingtext-mn h1{font-size: 42px;}
+	.header-nav-menu-popup-main ul li a{font-size: 40px;position: relative;z-index: 111}
+	.top-section .header-logo-img img{width: 70px}
+	.second-section .boxes-section h2{font-size: 35px;margin-bottom: 40px;padding-right: 15px;}
+	.second-section .box h3{font-size: 35px;color: #7A0114}
+	.second-section .box img{max-height: 430px}
+	.second-section .boxes-section{padding: 90px 0 40px;margin: 0 -15px;padding-left: 15px}
+	.transformeer-main .main-content-two .box a{font-size: 24px;padding: 20px 0}
+	.transformeer-main .main-content-two .box a:hover i{transform: translateX(15px);}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 50px;margin-bottom: 10px;}
+	.projecton-head-mn p{font-size: 24px;margin-bottom: 30px}
+	.interesse-head h1{font-size: 60px;}
+	.interesse-head P{font-size: 22px;}
+	.second-section .box p{font-size: 20px;padding: 0 10px 12px;opacity: 1;visibility: visible;}
+	.vw-sld-mn{left: 0;height: fit-content;padding-bottom: 70px;width: 100%;position: unset;margin: 0}
+	.vw-voor-contant h2{font-size: 38px;}
+	.vw-voor-sldone-mns{margin: 0px 12px}
+	.footer-main .footer-part .logo-area img{width: 140px;margin-left: -14px}
+	.footer-main .footer-part{padding: 40px 0}
+	.uw-voor-main{padding: 60px 0 100px;overflow: hidden;}
+	.interesse-sec-main{padding: 110px 0px}
+	.banner-section-main-one img{min-height: 600px;}
+	.second-section .simple-text p{font-size: 22px;}
+	.lees-meer-main .big-text{align-items: flex-start;flex-wrap: wrap;position: unset;}
+	.transformeer-main .main-content-two{margin-top: 20px;width: 100%}
+	.transformeer-main .main-content-one p{font-size: 22px;margin: 18px 0 28px;max-width: 100%}
+	.diensten-page-sec-two .projecten-image img{height: auto;}
+	.footer-main .footer-copy{padding: 17px 0}
+	.second-section .col-lg-4{padding: 0 8px;}
+	.vw-voor-contant p{font-size: 22px;line-height: 32px}
+	.diensten-page-sec-two.hmpg .row.projecten-sec-line.diensten-pg .pgdtls-p p,
+	.pgdtls-p p{font-size: 20px;}
+	.uw-voor-sld-sec-mn .slick-prev,
+	.uw-voor-sld-sec-mn .slick-next{width: 20px;background-size: contain;background-repeat: no-repeat;height: 25px;}
+	.top-section.changeclr .header-main-mnbr{padding: 20px 0}
+	.toggle{height: 45px;width: 45px;}
+	.toggle span:nth-child(2){height: 5px;transform: translateY(-12px)}
+	.toggle span:nth-child(1){width: 36px;height: 5px;}
+	.toggle span:nth-child(3){width: 28px;height: 5px;transform: translateY(12px)}
+	.second-section .box .text.heading{height: 120px;bottom: 12%;}
+	.second-section .box .text{height: 390px;}
+	.second-section{padding: 50px 0 100px;}
+	.lees-meer-main .big-text .right-part p{font-size: 22px;line-height: 30px;}
+	.transformeer-main .main-content-one a{margin-top: 30px;font-size: 20px;padding: 8px 30px;bottom: -100px;position: absolute;}
+	.transformeer-main .main-content-two .box a i{padding-left: 10px}
+	.diensten-page-sec-two{padding: 120px 0px;overflow: hidden;}
+	.projecton-head-mn{padding: 0}
+	.cnct-itp input{font-size: 22px;}
+	.row.interesse-form-main{margin-top: 45px}
+	.uw-voor-main .text-content p{font-size: 22px;line-height: 32px}
+	.footer-main .footer-part .box{padding: 15px 0}
+	.footer-main .footer-copy a{margin-left: 40px}
+	.linkedin-text{display: none;}
+	.menu-open .header-nav-menu-popup-main{padding: 0}
+	.header-main-mnbr{padding: 15px 0 0}
+	.header-main-mnbr .container{padding: 0 15px}
+	.menu-bar-main{position: relative;z-index: 1111111}
+	.header-nav-menu-popup-main .menu-bar-main .linkedin-text h6,
+	.menu-bar-main .linkedin-text{display: block;}
+	.header-nav-menu-popup-main .menu-bar-main .linkedin-text{transform: unset;bottom: -90px;top: unset;right: 0;left: 0;margin: auto;}
+	.header-nav-menu-popup-main ul li{margin-bottom: 18px;}
+	.transformeer-main .main-content-one h1
+	.smakbird-bannerheadingtext-mn h1 br{display: none;}
+	.top-section.changeclr{display: none;}
+	.second-section .box:before{opacity: 1;visibility: visible;}
+	.diensten-page-sec-two.hmpg .slick-dots,
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots,
+	.second-section .boxes-section .slick-dots{bottom: -60px;width: 85%;right: 0;margin: 0;flex-wrap: nowrap;display: flex;align-items: center;padding-right: 28px;left: 0;margin: auto;}
+	.diensten-page-sec-two.hmpg .slick-dots li,
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots li,
+	.second-section .boxes-section .slick-dots li{margin: 0;width: 100%;height: fit-content;padding: 14px 0;transition: all 0.5s;}
+	.diensten-page-sec-two.hmpg .slick-dots button,
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots button,
+	.second-section .boxes-section .slick-dots li button{width: 100%;background-color: #000;height: 1px;margin: 0;padding: 0;}
+	.diensten-page-sec-two.hmpg .slick-dots li button:before,
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots li button:before,
+	.second-section .boxes-section .slick-dots li button:before{display: none;}
+	.diensten-page-sec-two.hmpg .slick-dots li.slick-active button,
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots li.slick-active button,
+	.second-section .boxes-section .slick-dots li.slick-active button{height: 4px;background-color: #7A0114}
+	.lees-meer-main .big-text h1{width: 100%;padding: 0 28px;}
+	.diensten-pg-btn a,
+	.interesse-sec-btn a,
+	.text-content a,
+	.lees-meer-main .big-text .right-part a{font-size: 20px;padding: 8px 30px}
+	.transformeer-main .main-content-one{width: 100%;}
+	.diensten-page-sec-two.hmpg .projecten-main-sec-two{flex-direction: column-reverse;padding: 0 28px}
+	.diensten-page-sec-two.hmpg .row.projecten-sec-line.diensten-pg{margin:40px 0 0;overflow: visible;padding-left: 28px;}
+	.diensten-page-sec-two .diensten-pg-btn a{margin-top: 140px;}
+	.diensten-page-sec-two.hmpg .slick-dots{bottom: -80px;padding: 0}
+	.uw-voor-main .d-flex{flex-direction: column-reverse;}
+	.vw-sld-img img{max-height: 800px}
+	.second-section .mobile-boxes{display: block;}
+	.second-section .desktop-boxes{display: none!important;}
+	.uw-voor-main .text-content{margin-bottom: 40px;margin-top: 0}
+	.uw-voor-main .container{padding: 0;width: 100%}
+	.uw-voor-main .uw-voor-sld-sec-mn{padding-left: 24px}
+	.uw-voor-main .text-content{padding: 0 28px;}
+	.uw-voor-sld-sec-mn .slick-dots{width: 85%;left: 0;right: 0;margin: auto;}
+	.footer-main .footer-part .box.logo-area{text-align: center;margin-bottom: 20px}
+	.footer-main .container{padding: 0 28px 0 48px}
+	.footer-main .footer-part .box h3{font-size: 34px;}
+	.footer-main .footer-part .box.location-box p, 
+	.footer-main .footer-part .box.location-box p a,
+	.footer-main .footer-part .box ul li a{font-size: 24px;}
+	.footer-main .footer-part .box.location-box .social-icons a i{font-size: 40px;margin-right: 25px}
+	.footer-main .footer-copy p, 
+	.footer-main .footer-copy a{margin: auto;text-align: center;width: 100%;font-size: 17px}
+	.footer-main .footer-copy .copy-box{margin: 15px auto;display: flex;}
+	.footer-main .footer-copy .copy-box a{min-width: 170px;}
+	.diensten-page-sec-two.hmpg .container{padding: 0}
+	.footer-main .footer-part .box.last-footer-box h3 span{display: none;}
+
+	/* Over one */
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 40px;}
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -22%}
+	.our-one-pg-bnr .smakbird-bannerheadingtext-mn p{font-size: 20px;}
+
+	/* werkwijze */
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.mn-werkw-secmn{max-width: 100%;flex-wrap: wrap;}
+	.opmenten-sec-mn-one{max-width: 100%;flex-wrap: wrap;}
+	.opmenten-sec-mn-one img{width: 100%;height: auto;}
+	.opmenten-sec-mn-one.two{margin-top: 0;max-width: 100%;padding: 0 28px;margin-bottom: -90%}
+	.opmentten-img-sec{width: 100%}
+	.update-devlopment-section .projecton-head-mn{padding-left: 5px}
+	.opmentten-text-first h1,
+	.update-devlopment-section .projecton-head-mn h1,
+	.diensten-text-count-mn h1{font-size: 40px;line-height: 40px}
+	.update-devlopment-section .projecton-head-mn h1,
+	.opmentten-text-first h1{margin-bottom: 15px}
+	.opmenten-section-main.sectn-sec-mn{padding: 80px 0px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two{margin-top:0}
+	.smakbird-bannerheadingtext-mn p{font-size: 20px;}
+	.werkwijze-section-main .diensten-text-count-mn{width: 100%;display: block;height: auto;}
+	.werkwijze-section-main .diensten-img-mn{width: 100%;padding-bottom:40px;height: auto;}
+	.diensten-text-count-mn p{max-width: 100%}
+	.update-devlopment-section .row.projecten-main-sec-two{flex-direction: column-reverse;}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one,
+	.werkwijze-section-main .mn-werkw-secmn{flex-direction: column-reverse;}
+	.opmentten-contant-sec{width: 100%;padding-left: 24px;padding-top: 50px}
+	.opmenten-sec-mn-one .opmentten-text-first{margin: 0 0 50px!important;}
+	.opmentten-btn-mn a{font-size: 20px;padding: 7px 30px}
+	.opmenten-sec-mn-one.two .opmentten-contant-sec{padding-left: 0}
+	.update-devlopment-section{margin-top: 90%;padding: 20px 0px 60px}
+	.projecten-image-sectn-sec img{width: 100%;height: auto;}
+	.update-devlopment-section .projecten-main-sec-two p{font-size: 20px;margin-bottom: 40px}
+	.opmenten-section-main.sectn-sec-mn .opmentten-contant-sec{padding-left: 0}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one{padding-left: 28px;max-width: 100%}
+	.werkwijze-section-main .diensten-page-start{padding-left: 28px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one .opmentten-contant-sec,
+	.werkwijze-section-main .diensten-text-count-mn,
+	.opmenten-sec-mn-one{padding-right: 28px}
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one.two .opmentten-contant-sec,
+	.opmenten-section-main.sectn-sec-mn .opmenten-sec-mn-one{padding-right: 0}
+
+	/* projecten */
+	.onze-mrkn-head h1{margin-bottom: 50px}
+/*	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main .img-one img{margin: auto;}*/
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main{width: 100%;display: block;}
+/*	.slick-initialized .slick-slide{width: 400px!important;}*/
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots{bottom: -90px;padding-right: 0}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec{padding: 120px 0px 200px;}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec h1{font-size: 40px;}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-track{height: 100px;overflow: hidden;}
+
+	.banner-section-main-one.our-one-pg-bnr.contact-pg-bnr-clr .smakbird-bannerheadingtext-mn{padding: 40px 0 0!important}
+	.banner-section-main-one.our-one-pg-bnr.contact-pg-bnr-clr .container{height: 100%;align-items: center;display: flex;}
+	.banner-section-main-one.our-one-pg-bnr.contact-pg-bnr-clr .banner-contant-sec-mn-one{padding: 0}
+}
+
+@media screen and (max-width:575px)
+{
+	/* 	Home page  */
+	.banner-section-main-one img{min-height: 700px}
+	.second-section .box p{font-size: 22px;padding-bottom: 30px;line-height: 30px}
+	.lees-meer-main .big-text .left-part{right: 10%;}
+	.lees-meer-main .last-image{max-width: 440px;bottom: -28%}
+	.lees-meer-main{padding-bottom: 18rem}
+	.transformeer-main{padding:25rem 0 14rem}
+	.diensten-page-sec-two.hmpg .slick-dots, 
+	.second-section .boxes-section .slick-dots{width: 78%;}
+	.footer-main .footer-copy .copy-box a{min-width: 140px}
+
+	/* Over one */
+	.over-one-pg-mn-meer.lees-meer-main .last-image{bottom: -26%}
+	.uw-voor-main .uw-voor-sld-sec-mn{padding-left: 18px}
+	.uw-voor-main .slick-list{padding-left: 0!important}
+	.vw-voor-sldone-mns{margin: 0 10px;}
+
+	/* projecten */
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .onze-market-slider-main .img-one img{max-width: 80%;margin: auto;}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-track{height: 80px;}
+}
+
+@media screen and (max-width:480px)
+{
+	/* Home page  */
+	.top-section .header-logo-img img{width: 57px}
+	.smakbird-bannerheadingtext-mn h1{font-size: 35px;}
+	.second-section .simple-text p{font-size: 20px;}
+	.second-section .boxes-section{padding-left: 0}
+	.transformeer-main .main-content-one h1, .lees-meer-main .big-text h1{font-size: 35px;}
+	.interesse-head h1{font-size: 45px;}
+	.second-section .col-lg-4{padding: 0 6px;}
+	.second-section .box img{height: 500px;max-height: fit-content;}
+	.second-section .box .text{height: 420px;}
+	.second-section .box .text.heading{bottom: 10%;padding: 0 10px}
+	.second-section{padding: 50px 0 120px}
+	.lees-meer-main .big-text .left-part{top: 13%;right: 15px}
+	.lees-meer-main .big-text h1{padding: 0;width: fit-content;max-width: 300px}
+	.lees-meer-main .big-text h1 br{display: none;}
+	.lees-meer-main .big-text .right-part p{font-size: 20px;}
+	.transformeer-main .main-content-one a,
+	.diensten-pg-btn a, 
+	.interesse-sec-btn a, 
+	.text-content a, 
+	.lees-meer-main .big-text .right-part a{padding: 7px 30px}
+	.lees-meer-main .last-image{padding: 0 28px;max-width: 390px}
+	.lees-meer-main{padding-bottom: 13rem}
+	.transformeer-main{padding-top: 20rem}
+	.transformeer-main .main-content-one p{font-size: 20px}
+	.transformeer-main .main-content-two .box a{font-size: 20px;padding: 16px 0;line-height: 21px;}
+	.lees-meer-main .big-text .right-part a i, .transformeer-main .main-content-one a i{padding-left: 3px}
+	.projecton-head-mn p{font-size: 20px}
+	.diensten-page-sec-two{padding: 100px 0}
+	.diensten-page-sec-two.hmpg .row.projecten-sec-line.diensten-pg .pgdtls-p p, 
+	.pgdtls-p p{font-size: 15px}
+	.diensten-page-sec-two.hmpg .slick-dots{bottom: -60px;}
+	.diensten-page-sec-two .diensten-pg-btn a{margin-top: 100px;}
+	.interesse-sec-main{padding: 80px 0 120px;}
+	.cnct-itp input,
+	.uw-voor-main .text-content p,
+	.interesse-head P{font-size: 20px}
+	.interesse-sec-main .col-md-6{padding: 0}
+	.uw-voor-main .text-content h2{font-size: 45px;line-height: 42px;}
+	.vw-voor-contant h2{font-size: 30px;line-height: 28px;}
+	.vw-voor-contant p{font-size: 20px;line-height: 27px;}
+	.vw-voor-sldone-mns{margin: 0 7px;}
+	.uw-voor-main .uw-voor-sld-sec-mn{padding: 0}
+	.vw-sld-mn {padding-left: 22px}
+	.vw-sld-mn .slick-list{padding: 0px 50px 0 0!important}
+	.uw-voor-sld-sec-mn .slick-dots{width: 75%}
+	.uw-voor-main{padding: 60px 0 80px}
+	.footer-main .footer-part .logo-area img{width: 111px}
+	.footer-main .footer-part .box h3{font-size: 30px}
+	.footer-main .footer-part .box.location-box p, 
+	.footer-main .footer-part .box.location-box p a, 
+	.footer-main .footer-part .box ul li a{font-size: 22px}
+	.footer-main .footer-part .box.logo-area{margin-bottom: 30px}
+	.footer-main .footer-copy .copy-box a{min-width: fit-content;padding: 0 15px 25px}
+	.footer-main .footer-copy .container{padding: 0 28px;}
+	.footer-main .footer-copy p, .footer-main .footer-copy a{font-size: 14px}
+	.footer-main .footer-copy p{padding: 0 50px}
+	.footer-main .footer-copy{width: 95%;margin: auto;}
+	.footer-main{background-color: #242424}
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 45px}
+	.banner-section-main-one img{min-height: 500px}
+	.banner-countant-section .container{padding: 0 10px}
+
+	/* Over one */
+	.over-one-first-sec-mn .renovlies-main-sec{padding: 80px 0px;}
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 35px;}
+	.banner-section-main-one.our-one-pg-bnr img{min-height: 612px}
+	.banner-section-main-one.our-one-pg-bnr .banner-contant-sec-mn-one{padding-bottom: 55px;}
+	.banner-section-main-one.our-one-pg-bnr .banner-countant-section{align-items: end;}
+	.over-one-pg-mn-meer.lees-meer-main .big-text h1 br{display: block;}
+	.over-one-pg-mn-meer.lees-meer-main .big-text .left-part{right: 55px}
+	.our-one-pg-bnr .smakbird-bannerheadingtext-mn p{font-size: 18px}
+
+	/* werkwijze */
+	.banner-section-main-one.werkwijze img{min-height: 600px}
+	.banner-section-main-one.werkwijze .banner-countant-section{align-items: flex-end;padding-bottom: 60px}
+	.opmentten-text-first h1, .update-devlopment-section .projecton-head-mn h1, .diensten-text-count-mn h1{font-size: 35px}
+	.werkwijze-section-main .diensten-page-start{padding-bottom: 70px}
+	.update-devlopment-section .projecton-head-mn h1, .opmentten-text-first h1{margin-bottom: 20px}
+	.update-devlopment-section{padding-top: 0}
+
+	/* projecten */
+	.onze-marken-main.onze-mrkt-projecten-pg-sec h1{font-size: 40px;}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-track{height: 57px;}
+
+	.onze-marken-main.onze-mrkt-projecten-pg-sec.dein-sec-m{padding-top: 0}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec.dein-sec-m .slick-track{height: 68px;}
+}
+
+@media screen and (max-width:389px)
+{
+	/* Home page */
+	.smakbird-bannerheadingtext-mn h1{font-size: 29px}
+	.second-section .box{height: 500px}
+	.transformeer-main .main-content-one p,
+	.cnct-itp input, 
+	.vw-voor-contant p,
+	.uw-voor-main .text-content p, 
+	.interesse-head P,
+	.second-section .box p{font-size: 16px;line-height: 27px;}
+	.second-section .box h3{font-size: 30px;}
+	.lees-meer-main .big-text h1{font-size: 28px;line-height: 30px}
+	.lees-meer-main .big-text .right-part p{font-size: 17px;}
+	.lees-meer-main{padding-bottom: 9rem}
+	.transformeer-main{padding-top: 18rem}
+	.transformeer-main .main-content-one h1, .lees-meer-main .big-text h1{font-size: 30px;line-height: 35px}
+	.uw-voor-main .text-content h2,
+	.diensten-page-sec-two .projecton-head-mn h1{font-size: 35px;line-height: 40px}
+	.vw-voor-contant h2{font-size: 26px;}
+	.footer-main .footer-part .box h3{font-size: 24px;}
+	.footer-main .footer-part .box.location-box p, .footer-main .footer-part .box.location-box p a, .footer-main .footer-part .box ul li a{font-size: 18px}
+	.footer-main .container{padding: 0 20px 0 34px}
+	.footer-main .footer-copy p{padding: 0 20px}
+	.footer-main .footer-part .box.location-box .social-icons a i{font-size: 32px}
+	.smakbird-bannerheadingtext-mn h1 br{display: none;}
+	.header-nav-menu-popup-main ul li a{font-size: 35px}
+
+	/* Over one */
+	.banner-section-main-one.our-one-pg-bnr img{min-height: 542px}
+	.renovlies-main-sec .projecton-head-mn h1{font-size: 32px}
+
+	/* werkwijze */
+	.opmentten-text-first h1, .update-devlopment-section .projecton-head-mn h1, .diensten-text-count-mn h1{font-size: 32px}
+	.opmentten-btn-mn a{padding: 7px 22px;font-size: 17px}
+
+	/* projecten */
+	.onze-marken-main.onze-mrkt-projecten-pg-sec{padding: 80px 0px 140px!important}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec .slick-dots{bottom: -50px;}
+
+	.onze-marken-main.onze-mrkt-projecten-pg-sec.dein-sec-m{padding-top: 0}
+	.onze-marken-main.onze-mrkt-projecten-pg-sec.dein-sec-m .slick-track{height: 58px;}
+}

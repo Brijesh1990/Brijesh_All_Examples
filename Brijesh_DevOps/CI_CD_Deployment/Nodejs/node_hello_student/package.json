@@ -1,0 +1,11 @@
+{
+  "name": "node_hello_student",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for CI/CD using Docker & Jenkins",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Student",
+  "license": "ISC"
+}

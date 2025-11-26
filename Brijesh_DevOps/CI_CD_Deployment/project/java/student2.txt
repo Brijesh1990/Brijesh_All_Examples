@@ -1,0 +1,25 @@
+Student 2 – Task: JSON API App
+
+Repository name: java_json_student2
+App Port: 8082
+
+Task:
+
+Create a small Java app returning JSON:
+
+{ "message": "Hello from Student 2!" }
+
+
+Expose port 8082 via Docker Compose.
+
+Jenkins automates build → run container.
+
+Marks (out of 5):
+
+Criteria	Marks
+JSON output correct	1
+Dockerfile builds image	1
+Compose exposes port correctly	1
+Jenkins pipeline works	1
+Browser output verified	1
+Total	5

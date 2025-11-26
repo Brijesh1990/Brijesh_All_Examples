@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Buy new car</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./style/main.css'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./responsive/responsive.css'>
+    <!-- ==== bootstrap css cdn ==== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <!-- ==== slider css cdn ==== -->
+    <link rel="stylesheet" type="text/css" href="slick-1.8.1/slick/slick-theme.css" />
+    <link rel="stylesheet" type="text/css" href="slick-1.8.1/slick/slick.css" />
+    <!-- ==== AOS library ==== -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- ==== bootstrap js cdn ==== -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+    <!-- ==== bootstrap icon cdn ==== -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- ==== google font cdn ==== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&display=swap" rel="stylesheet">
+    <!-- ==== jquery cdn ==== -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src='./js/main.js'></script>
+</head>
+
+<body>
+
+    <!-- ==== load line ==== -->
+
+    <div class="header">
+        <div class="progress-container">
+            <div class="progress-bar" id="myBar"></div>
+        </div>
+    </div>
+
+    <!-- ==== back to top ==== -->
+
+    <div class="go-top" style="display: block;">
+        <i class="bi bi-chevron-up"></i>
+    </div>
+
+    <!-- ==== navbar star ==== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top mainnvbr">
+        <div class="container-fluid nvbrcntrn">
+            <a class="navbar-brand" href="#">Car Dealership</a>
+            <button class="navbar-toggler p-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <div class="toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-lg-0 mnnvbr-ul">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="BuyNewCars.html">Buy New Cars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="buyUsedCars.html">Buy Used Cars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sell.html">Sell</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Our-Services.html">Our Services </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ContactUs.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+
+                        <button type="button" class="book-btn"><a class="nav-link" href="#">BOOK AN
+                                APPOINTMENT</a></button>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==== navbar End ==== -->
+
+    <!-- ==== hero section start ==== -->
+
+    <div class="container-fluid buy-new-car-main">
+        <div class="about-hero-cncnt">
+            <h5 data-aos="fade-up" data-aos-duration="1200">New Cars</h5>
+            <p data-aos="fade-up" data-aos-duration="1400">Showroom</p>
+        </div>
+    </div>
+
+    <!-- ==== hero section End ==== -->
+
+    <!-- ==== brand and prices start ==== -->
+
+    <div class="container bandp-main py-4">
+
+        <div class="row selct-mn">
+
+            <div class="col-md-6 d-flex justify-content-end">
+                <div class="slct-one">
+                    <label for="">Filter by Brand</label>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>All</option>
+                        <option value="1">One</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="slct-two">
+                    <label for="">Filter by Prices</label>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>All</option>
+                        <option value="1">One</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                    </select>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==== brand and prices End ==== -->
+
+    <!-- ==== new car list-one section start ==== -->
+
+    <div class="container-fluid p-0 new-car-section">
+
+        <div class="row bynwcr-rwmn">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/one-img-cr.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/mrcidi.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==== new car list-one section End ==== -->
+
+    <!-- ==== new car list-two section start ==== -->
+
+    <div class="container-fluid p-0 new-car-section">
+
+        <div class="row bynwcr-rwmn">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/one-img-cr.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/mrcidi.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==== new car list-two section End ==== -->
+
+    <!-- ==== new car list-Three section Start ==== -->
+
+    <div class="container-fluid p-0 new-car-section">
+
+        <div class="row bynwcr-rwmn">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/one-img-cr.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/mrcidi.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="./image/blue-mrcidis.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <p class="sldr-pera-one">Mercedes-Benz</p>
+                        <p class="sldr-pera-two">Mercedes-Benz E53 Mild Hybrid AMG</p>
+                        <div class="evrg">
+                            <div class="km">
+                                <p class="lbl-count">250</p>
+                                <p class="lbl-cncnt">KM/HR</p>
+                            </div>
+                            <div class="cc">
+                                <P class="lbl-count">2,999</P>
+                                <P class="lbl-cncnt">CC</P>
+                            </div>
+                            <div class="kms">
+                                <P class="lbl-count">4.5s</P>
+                                <p class="lbl-cncnt">0-100</p>
+                            </div>
+                        </div>
+                        <div class="cpcity">
+                            <div class="row">
+                                <div class="col-md-6 text-start">Engine Type:</div>
+                                <div class="col-md-6 text-end">3.0L inline-6 turbo</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Exterior Colour:</div>
+                                <div class="col-md-6 text-end">Obsidian Black Metallic</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour (Carpet):</div>
+                                <div class="col-md-6 text-end">-</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 text-start">Interior Colour:</div>
+                                <div class="col-md-6 text-end">Black</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row cntctcrdsec">
+                        <div class="col-md-10 see-dtls">
+                            <a href="#">See Details</a>
+                        </div>
+                        <div class="col-md-2 phone-bi">
+                            <a href="#"><i class="bi bi-telephone-outbound"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==== new car list-Three section End ==== -->
+
+    <!-- ==== provide the best service start ==== -->
+
+    <div class="container-fluid provide-best-srvc-main mt-5 mb-3">
+
+        <div class="row">
+            <div class="col-md-7">
+                <div class="provide-bst-srvic-sec">
+                    <h5 class="text-white aos-init aos-animate" data-aos="fade-up" data-aos-duration="1000">We Provide The Best Service</h5>
+                    <p class="text-white aos-init aos-animate" data-aos="fade-up" data-aos-duration="1200">We pride ourselves for providing
+                        the best post-purchase experience in the
+                        industry. <br>  Whatever problems you may face, we got you covered.</p>
+
+                    <a href="Our-Services.html"><button type="button" class="new-carsbtn-two mt-2">See Our Services</button></a>
+
+                </div>
+            </div>
+            <div class="col-md-5"></div>
+        </div>
+
+    </div>
+
+    <!-- ==== provide the best service End ==== -->
+
+
+    <!-- ==== follow-us section start ==== -->
+
+    <div class="container-fluid p-0 follow-us">
+        <h5 class="text-center mt-4 mb-2">Follow Us</h5>
+        <div class="row">
+            <div class="col-md-3 text-center py-2">
+                <img src="./image/Rectangle 7412.png" alt="car-image" class="img-fluid aos-init aos-animate" data-aos="zoom-in-up" data-aos-duration="1000">
+            </div>
+            <div class="col-md-3 text-center py-2">
+                <img src="./image/Rectangle 7414.png" alt="car-image" class="img-fluid aos-init aos-animate" data-aos="zoom-in-up" data-aos-duration="1200">
+            </div>
+            <div class="col-md-3 text-center py-2">
+                <img src="./image/Rectangle 7413.png" alt="car-image" class="img-fluid aos-init aos-animate" data-aos="zoom-in-up" data-aos-duration="1400">
+            </div>
+            <div class="col-md-3 text-center py-2">
+                <img src="./image/Rectangle 7415.png" alt="car-image" class="img-fluid aos-init aos-animate" data-aos="zoom-in-up" data-aos-duration="1600">
+            </div>
+        </div>
+
+        <div class="icon-social">
+            <div class="fb" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="900">
+                <img src="./image/facebook-icon.png" class="img-fluid" alt="facebook-icon">
+            </div>
+
+            <div class="insta" data-aos="flip-right" data-aos-easing="ease-out-cubic" data-aos-duration="900">
+                <img src="./image/instagram-icon.png" class="img-fluid" alt="instagram-icon">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ==== follow-us section End ==== -->
+
+    <!-- ==== book appoiment sec start ==== -->
+
+
+    <div class="container-fluid book-appoimnt">
+
+        <div class="row">
+
+            <div class="col-md-8">
+                <div class="provide-bst-srvic">
+                    <h5 class="text-white">Book Your Appointment With Us Now</h5>
+                    <p class="text-white">We pride ourselves for providing the best post-purchase experience in the
+                        industry. Whatever problems you may face, we got you covered.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex align-items-center justify-content-center">
+                <button type="button" class="new-carsbtn respo">Book An Appointment</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==== book appoiment sec start ==== -->
+
+    <!-- ==== map sec start ==== -->
+
+    <div class="container-fluid p-0 map-images">
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118147.68689073047!2d70.7388947553034!3d22.273625027480104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3959c98ac71cdf0f%3A0x76dd15cfbe93ad3b!2sRajkot%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1718094254277!5m2!1sen!2sin"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+    <!-- ==== map sec End ==== -->
+
+    <!-- ==== footer start ==== -->
+
+    <div class="container-fluid mt-3 ftr-cnctr">
+
+        <div class="row">
+
+            <div class="col-lg-4">
+                <h5><b>Your Logo</b></h5>
+                <p class="mt-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                    has been the
+                    industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+                    and scrambled it to make a type specimen book.</p>
+            </div>
+
+            <div class="col-lg-2">
+                <h5><b>Company</b></h5>
+
+                <ul class="ftr-ul">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">New Cars</a></li>
+                    <li><a href="#">Used Cars</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-2">
+
+                <h5><b>Our Services</b></h5>
+
+                <ul class="ftr-ul">
+                    <li><a href="#">Sell Used</a></li>
+                    <li><a href="#">CarsOur</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <h5><b>Our Showrooms</b></h5>
+
+                <div class="ftr-lstsction">
+                    <div class="ftr-add">
+                        <div class="loction">
+                            <img src="./image/location-img.svg" alt="location-icon">
+                        </div>
+                        <div>
+                            <div>33 Ubi Ave 3, #01-74, Singapore 408868 </div>
+                            <div>210 Turf Club Road, Lot B11 Car Mall @ The Grandstand Singapore 287995</div>
+                        </div>
+                    </div>
+
+                    <div class="ftr-add">
+                        <div class="phone">
+                            <img src="./image/bibiphone.svg" alt="phone-icon">
+                        </div>
+                        <p>(+65) 9859 6432 / 8511 9475</p>
+                    </div>
+
+                    <div class="ftr-add">
+                        <div class="msg">
+                            <img src="./image/msg-icon.svg" alt="msg-icon">
+                        </div>
+                        <p>admin@msvengg.com.sg</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container 2024 rights-reserved">
+            <hr>
+            <p class="mt-3"><i class="bi bi-c-circle"></i> 2024 company name All rights reserved</p>
+        </div>
+
+    </div>
+
+    <!-- ==== footer End ==== -->
+    <!-- ==== AOS library ==== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- ==== slider js cdn ==== -->
+    <script src="slick-1.8.1/slick/slick.min.js"></script>
+
+    <script>
+
+        $('.bynwcr-rwmn').slick({
+            dots: false,
+            infinite: true,
+            speed: 300,
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            responsive: [
+                {
+                    breakpoint: 1024,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 2,
+                        infinite: true,
+                        dots: true
+                    }
+                },
+                {
+                    breakpoint: 600,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                },
+                {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }
+            ]
+        });
+
+    </script>
+
+    <script>
+        let menuToggle = document.querySelector(".toggle");
+        menuToggle.onclick = function () {
+            menuToggle.classList.toggle("active")
+        }
+    </script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <script>
+        // ====== scroll navbar background & color change Start =====
+
+        $(document).ready(function () {
+            $(window).scroll(function () {
+                var scroll = $(window).scrollTop();
+                if (scroll > 150) {
+                    $(".mainnvbr").css("background", "#000000bd",);
+                }
+
+                else {
+                    $(".mainnvbr").css("background", "#ff000000");
+
+                }
+            })
+        });
+    </script>
+
+    <!-- ==== back to top ==== -->
+
+    <script>
+        $(function () {
+
+            //Scroll event
+            $(window).scroll(function () {
+                var scrolled = $(window).scrollTop();
+                if (scrolled > 200) $('.go-top').fadeIn('slow');
+                if (scrolled < 200) $('.go-top').fadeOut('slow');
+            });
+
+            //Click event
+            $('.go-top').click(function () {
+                $("html, body").animate({ scrollTop: "0" }, 500);
+            });
+
+        });
+    </script>
+
+    <script>
+
+        // ==== load line ====
+
+        window.onscroll = function () { myFunction() };
+
+        function myFunction() {
+            var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            var scrolled = (winScroll / height) * 100;
+            document.getElementById("myBar").style.width = scrolled + "%";
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1753 @@
+@media screen and (min-width:1537px) and (max-width:2048px) {
+
+    .home-banner-main {
+        width: 100%;
+        height: 85vh;
+        margin: auto;
+        background-color: black;
+        display: flex;
+        align-items: center;
+    }
+
+    .home-companies-grow-main {
+        width: 100%;
+        margin: auto;
+        /* padding: 85px 0px; */
+        background-color: black;
+        height: 95vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .logos img {
+        width: 400px;
+    }
+
+}
+
+@media screen and (min-width:1241px) and (max-width:1500px) {
+
+    .home-banner-main,
+    .home-companies-grow-main {
+        height: auto;
+        padding: 40px 0px;
+    }
+
+    /* ==== home page start ==== */
+
+    .nav-menu li a {
+        padding: 8px;
+        font-size: 15px;
+    }
+
+    .button-main a {
+        padding: 14px 40px;
+    }
+
+    .home-testi-counte-one {
+        height: 580px;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== brand-building page start ==== */
+
+    .web-design-contact {
+        padding: 85px 12px;
+    }
+
+    /* ==== brand-building page End ==== */
+
+}
+
+@media screen and (min-width:1025px) and (max-width:1240px) {
+
+    .home-banner-main,
+    .home-companies-grow-main {
+        height: auto;
+        padding: 40px 0px;
+    }
+
+    /* ==== home page start ==== */
+
+    .nav-menu li a {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    .button-main a {
+        padding: 6px 30px;
+    }
+
+    .home-testi-counte-one {
+        height: 580px;
+    }
+
+    .banner-home-counte h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1 {
+        font-size: 46px;
+    }
+
+    .banner-home-counte h2,
+    .home-tips-advice-card-head h5 {
+        font-size: 22px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 30px;
+    }
+
+    .dgtl-home-head h1 {
+        font-size: 50px;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== brand-building page start ==== */
+
+    .web-design-contact {
+        padding: 85px 12px;
+    }
+
+    .web-design-contact-counte {
+        padding-right: 40px;
+    }
+
+    /* ==== brand-building page End ==== */
+
+    /* ==== investor-desk page start ==== */
+
+    .invstr-dsk-bnr-head h1 {
+        font-size: 50px;
+    }
+
+    .invstr-dsk-bnr-pera p {
+        font-size: 20px;
+    }
+
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 45px;
+    }
+
+    .id-hwc-c-m-head h6 {
+        font-size: 18px;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-prev {
+        top: -21%;
+        right: 12%;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-next {
+        left: 90%;
+    }
+
+    /* ==== investor-desk page End ==== */
+
+    /* ==== Digital marketing page start ==== */
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 46px;
+    }
+
+    .dgtl-mrkting-idea-head-main h1,
+    .pm-m-our-cllctn-card-head h1 {
+        font-size: 40px;
+    }
+
+    /* ==== Digital marketing page End ==== */
+
+}
+
+@media screen and (min-width:992px) and (max-width:1024px) {
+
+    /* ==== home page start ==== */
+
+    .logos img {
+        width: 250px;
+    }
+
+    .home-banner-main,
+    .home-companies-grow-main {
+        height: auto;
+        padding: 40px 0px;
+    }
+
+    .nav-menu {
+        margin-right: 10px;
+    }
+
+    .nav-menu li a {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    .button-main a {
+        padding: 6px 30px;
+    }
+
+    .home-testi-counte-one {
+        height: 580px;
+    }
+
+    .banner-home-counte h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1,
+    .home-companies-grow-main h1 {
+        font-size: 40px;
+    }
+
+    .banner-home-counte h2,
+    .home-tips-advice-card-head h5 {
+        font-size: 18px;
+    }
+
+    .home-companies-grow-main p {
+        font-size: 16px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 26px;
+    }
+
+    .dgtl-home-head h1 {
+        font-size: 50px;
+    }
+
+    .home-banner-button a,
+    .footer-button-a a,
+    .home-dgtl-home-head-button a,
+    .home-page-tips-advice-button a {
+        padding: 10px 30px;
+        font-size: 16px;
+    }
+
+    .home-page-degitl-main-two {
+        padding: 0px 80px 0px 0px;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-next {
+        width: 80px;
+        height: 80px;
+    }
+
+    .home-companies-grow-counte h5 {
+        font-size: 20px;
+    }
+
+    .footer-head-button h1 {
+        font-size: 55px;
+    }
+
+
+    /* ==== home page End ==== */
+
+    /* ==== brand-building page start ==== */
+
+    .web-design-contact {
+        padding: 85px 12px;
+    }
+
+    .web-design-contact-counte {
+        padding-right: 40px;
+    }
+
+    .acdn-head p br {
+        display: none;
+    }
+
+    .home-our-srvcs-counte {
+        padding-right: 30px;
+    }
+
+    .wd-call-us-cnct-sec .wd-call-us-cnct-sec-one {
+        width: 16%;
+    }
+
+    .wd-page-cnct-sbmt-button button {
+        padding: 12px 40px;
+    }
+
+    .w-design-head h1 {
+        font-size: 50px;
+    }
+
+    /* ==== brand-building page End ==== */
+
+    /* ==== investor-desk page start ==== */
+
+    .invstr-dsk-bnr-head h1 {
+        font-size: 50px;
+    }
+
+    .invstr-dsk-bnr-pera p {
+        font-size: 20px;
+    }
+
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 45px;
+    }
+
+    .id-hwc-c-m-head h6 {
+        font-size: 18px;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-prev {
+        top: -21%;
+        right: 12%;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-next {
+        left: 90%;
+    }
+
+    .investor-desk-how-we-can-card-main {
+        width: 49%;
+        margin-bottom: 20px;
+    }
+
+    /* ==== investor-desk page End ==== */
+
+    /* ==== Digital marketing page start ==== */
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 40px;
+    }
+
+    .dgtl-mrkting-idea-head-main h1,
+    .pm-m-our-cllctn-card-head h1 {
+        font-size: 35px;
+    }
+
+    .prmotn-mrktn-head h5 {
+        font-size: 18px;
+    }
+
+    /* ==== Digital marketing page End ==== */
+
+}
+
+@media screen and (min-width:768px) and (max-width:991px) {
+
+    .logos img {
+        width: 250px;
+    }
+
+    .home-banner-main,
+    .home-companies-grow-main {
+        height: auto;
+        padding: 40px 0px;
+    }
+
+    /* ==== home page start ==== */
+
+    .nav-menu {
+        margin-right: 10px;
+    }
+
+    .nav-menu li a {
+        padding: 5px;
+        font-size: 13px;
+    }
+
+    .button-main a {
+        padding: 6px 0px;
+        width: 115px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .home-testi-counte-one {
+        height: 580px;
+    }
+
+    .banner-home-counte h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1,
+    .home-companies-grow-main h1 {
+        font-size: 40px;
+    }
+
+    .banner-home-counte h2,
+    .home-tips-advice-card-head h5 {
+        font-size: 18px;
+    }
+
+    .home-companies-grow-main p {
+        font-size: 16px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 26px;
+    }
+
+    .dgtl-home-head h1 {
+        font-size: 50px;
+    }
+
+    .home-banner-button a,
+    .footer-button-a a,
+    .home-dgtl-home-head-button a,
+    .home-page-tips-advice-button a {
+        padding: 10px 30px;
+        font-size: 16px;
+    }
+
+    .home-page-degitl-main-two {
+        padding: 0px 0px 0px 0px;
+        width: 40%;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-next {
+        width: 80px;
+        height: 80px;
+    }
+
+    .home-companies-grow-counte h5 {
+        font-size: 20px;
+    }
+
+    .footer-head-button h1 {
+        font-size: 42px;
+    }
+
+    .box-card-main h5 {
+        font-size: 16px;
+    }
+
+    .companies-grow-card-one {
+        padding: 20px;
+    }
+
+    .home-our-srvcs-counte {
+        padding-right: 15px;
+    }
+
+    .home-page-dgtl-two-main {
+        width: 59%;
+    }
+
+    .footer-head-button {
+        width: 40%;
+    }
+
+    .footer-trusted-bt-video-sec {
+        width: 59%;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== brand-building page start ==== */
+
+    .web-design-contact {
+        padding: 85px 12px;
+    }
+
+    .web-design-contact-counte {
+        padding-right: 40px;
+    }
+
+    .acdn-head p br {
+        display: none;
+    }
+
+    .home-our-srvcs-counte {
+        padding-right: 30px;
+    }
+
+    .wd-call-us-cnct-sec .wd-call-us-cnct-sec-one {
+        width: 25%;
+    }
+
+    .wd-page-cnct-sbmt-button button {
+        padding: 12px 40px;
+    }
+
+    .w-design-head h1 {
+        font-size: 42px;
+    }
+
+    .w-design-head {
+        width: 100%;
+        max-width: 90%;
+    }
+
+    .w-dsign-acdn-card-one-main .accordion-button {
+        min-height: 121px;
+    }
+
+    .wd-faq-main-one,
+    .wd-page-cnct-one-itp {
+        width: 100%;
+    }
+
+    .wd-faq-main,
+    .wd-page-cnct-one-main {
+        flex-direction: column;
+    }
+
+    .wd-page-cnct-one-main {
+        margin-bottom: 0px;
+    }
+
+    .wd-page-cnct-one-itp {
+        margin-bottom: 20px;
+    }
+
+    .web-design-contact .row .col-md-4,
+    .home-page-our-services-main .row .col-md-4 {
+        width: 42%;
+    }
+
+    .web-design-contact .row .col-md-8,
+    .home-page-our-services-main .row .col-md-8 {
+        width: 58%;
+    }
+
+    .send-mail-form-footer-main {
+        padding: 32px 32px 39px;
+    }
+
+    .itp-ftr-one {
+        width: 40%;
+    }
+
+    /* ==== brand-building page End ==== */
+
+    /* ==== investor-desk page start ==== */
+
+    .invstr-dsk-bnr-head h1 {
+        font-size: 42px;
+    }
+
+    .invstr-dsk-bnr-pera p {
+        font-size: 18px;
+    }
+
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 40px;
+    }
+
+    .id-hwc-c-m-head h6 {
+        font-size: 18px;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-prev {
+        top: unset;
+        right: 106px;
+        left: 0 !important;
+        margin: auto;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-next {
+        left: 15px;
+        right: 0 !important;
+        top: unset;
+        margin: auto;
+    }
+
+    .investor-desk-how-we-can-card-main {
+        width: 49%;
+        margin-bottom: 20px;
+    }
+
+    .invstr-dsk-bnr-button .button-main a {
+        padding: 8px 20px;
+        width: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* ==== investor-desk page End ==== */
+
+
+    /* ==== Digital marketing page start ==== */
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 40px;
+    }
+
+    .dgtl-mrkting-idea-head-main h1,
+    .pm-m-our-cllctn-card-head h1 {
+        font-size: 35px;
+    }
+
+    .dgtl-mrktng-counte {
+        height: unset;
+        max-height: unset;
+        aspect-ratio: 2 / 2;
+    }
+
+    .prmotn-mrktn-head h5 {
+        font-size: 16px;
+    }
+
+    /* ==== Digital marketing page End ==== */
+
+    /* ==== promotional marketing page start ==== */
+
+    .prmotin-mrkting-brnd-box-one img {
+        width: 112px;
+    }
+
+    .pmtnl-mrktng-our-cllctin-card-one {
+        width: 32%;
+    }
+
+    .pmp-your-brand-matters-mn-two-sec-img {
+        width: 100%;
+        height: 400px;
+        background-size: 100% 100%;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec,
+    .pmp-your-brand-matters-mn-two {
+        width: 100%;
+    }
+
+    .pmp-your-brand-matters-mn-one {
+        flex-wrap: wrap;
+    }
+
+    .pmp-your-brand-matters-mn-two {
+        margin-top: 24px;
+    }
+
+    .promotional-marketing-our-collection-main {
+        padding: 60px 0px;
+    }
+
+    /* ==== promotional marketing page End ==== */
+
+}
+
+@media (max-width: 767px) {
+
+    .logos img {
+        width: 250px;
+    }
+
+    /* ==== home page Start ==== */
+
+    .button-main a,
+    .home-banner-button a,
+    .home-dgtl-home-head-button a,
+    .home-page-tips-advice-button a,
+    .footer-button-a a {
+        padding: 10px 40px;
+    }
+
+    .banner-home-counte h1,
+    .home-companies-grow-main h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1 {
+        font-size: 38px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 30px;
+    }
+
+    .boxes-main {
+        flex-wrap: wrap;
+    }
+
+    .box-card-main {
+        width: 24%;
+        margin-bottom: 12px;
+    }
+
+    .header-all-logo-main {
+        flex-wrap: wrap;
+    }
+
+    .home-banner-logos-images {
+        width: 24%;
+    }
+
+    .home-banner-main,
+    .home-companies-grow-main,
+    .home-page-our-services-main,
+    .home-degital-marketing-main,
+    .home-page-tips-advice-main,
+    .footer-main {
+        padding: 35px 0px;
+    }
+
+    .home-banner-main,
+    .home-companies-grow-main {
+        height: auto;
+    }
+
+    .companies-grow-card-main,
+    .review-home-head-main,
+    .home-page-degital-marketing-main-one,
+    .home-page-tips-advice-heading-main,
+    .footer-two-part-main,
+    .footer-sec-part-main {
+        flex-wrap: wrap;
+    }
+
+    .review-one-home,
+    .home-page-degitl-main-two,
+    .home-page-dgtl-two-main,
+    .home-page-tips-advice-one,
+    .home-page-tips-advice-two,
+    .footer-head-button,
+    .footer-trusted-bt-video-sec,
+    .footer-sec-one,
+    .footer-sec-two {
+        width: 100%;
+    }
+
+    .companies-grow-card-one {
+        width: 49%;
+        padding: 20px;
+        margin-bottom: 14px;
+    }
+
+    .home-our-srvcs-counte {
+        padding-right: 0;
+        position: unset;
+        top: 0px;
+    }
+
+    .h-our-srvs-btn-dsble,
+    .home-our-srvics-button,
+    .home-page-our-srvcs-cnct-button {
+        margin: auto;
+    }
+
+    .home-page-our-srvcs-cnct-button {
+        margin-top: 38px;
+        margin-bottom: 38px;
+    }
+
+    .home-our-srvcs-counte h5,
+    .h-our-srvsc-pragph p,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .dgtl-home-head h1,
+    .dgtl-home-head-prgph-one-main p,
+    .home-page-tips-advice-one h1,
+    .footer-head-button h1 {
+        text-align: center;
+    }
+
+    .testimonial-badges,
+    .footer-trusted-bt-video-sec,
+    .footer-sec-one {
+        margin-top: 18px;
+    }
+
+    .home-testi-counte-one {
+        height: 400px;
+    }
+
+    .home-page-degitl-main-two {
+        padding: 0px;
+    }
+
+    .dgtl-home-head h1,
+    .footer-head-button h1 {
+        font-size: 50px;
+    }
+
+    .dgtl-home-sprt-main {
+        margin: auto;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .home-dgtl-home-head-button,
+    .home-page-tips-advice-button,
+    .footer-button-a {
+        width: fit-content;
+        margin: auto;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .home-page-tips-advice-heading-main {
+        margin-bottom: 10px;
+    }
+
+    .home-tips-advice-card-head h5 {
+        font-size: 20px;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-next {
+        width: 80px;
+        height: 80px;
+    }
+
+    .footer-sec-part-main {
+        flex-direction: column-reverse;
+    }
+
+    .footer-logo-and-social {
+        justify-content: space-between;
+    }
+
+    .footer-nav-menu ul {
+        justify-content: flex-start;
+        display: none;
+    }
+
+    .footer-nav-menu ul li a {
+        padding: 10px;
+    }
+
+    .footer-copy-right-counte {
+        text-align: left;
+        margin-top: 14px;
+    }
+
+    .footer-sprate-line {
+        margin-top: 38px;
+        margin-bottom: 38px;
+    }
+
+    .send-mail-form-footer-main {
+        padding: 32px;
+    }
+
+    .header-main {
+        padding: 0px;
+    }
+
+    .home-page-our-services-scroll-main {
+        height: auto;
+        overflow-y: unset;
+        scrollbar-width: unset;
+    }
+
+    .featuredprojects-img,
+    .featuredprojects-img.stky-img-two,
+    .featuredprojects-img.stky-img-three,
+    .featuredprojects-img.stky-img-four,
+    .featuredprojects-img.stky-img-five,
+    .featuredprojects-img.stky-img-six,
+    .featuredprojects-img.stky-img-seven,
+    .featuredprojects-img.stky-img-eight {
+        position: unset;
+        margin-bottom: 24px;
+    }
+
+    .home-page-tips-advice-main {
+        position: relative;
+    }
+
+    .home-page-tips-advice-button {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 1;
+    }
+
+    .home-page-tips-advice-one {
+        margin-bottom: 16px;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== brand building page start ==== */
+
+    .w-design-head {
+        width: 100%;
+        max-width: 92%;
+    }
+
+    .w-design-head h1 {
+        font-size: 46px;
+    }
+
+    .w-dsign-acdn-card-one-main {
+        width: 49%;
+    }
+
+    .acdn-head p br {
+        display: none;
+    }
+
+
+    .w-dsign-acdn-card-one-main .accordion-button {
+        min-height: 110px;
+    }
+
+    .wd-faq-main-one,
+    .wd-page-cnct-one-itp {
+        width: 100%;
+    }
+
+    .wd-faq-main,
+    .wd-page-cnct-one-main {
+        flex-direction: column;
+    }
+
+    .wd-page-cnct-one-main {
+        margin-bottom: 0px;
+    }
+
+    .wd-page-cnct-one-itp {
+        margin-bottom: 20px;
+    }
+
+    .home-pg-our-srvcs-head .mnnv {
+        margin: auto;
+        margin-bottom: 30px;
+    }
+
+    .web-design-contact-counte {
+        padding: 12px;
+    }
+
+    .web-design-contact-counte h5,
+    .wd-button-box-main-cnct p {
+        text-align: center;
+    }
+
+    .home-pg-our-srvcs-sroll-all-count .row .col-md-12 {
+        padding: 12px;
+    }
+
+    .wd-call-us-cnct-sec .wd-call-us-cnct-sec-one {
+        width: 20%;
+    }
+
+    .wd-page-cnct-sbmt-button {
+        margin-top: 5px;
+    }
+
+    .wd-page-cnct-sbmt-button button {
+        padding: 12px 40px;
+    }
+
+    .website-design-page-main,
+    .web-design-contact {
+        padding: 35px 0px;
+    }
+
+    /* ==== brand building page End ==== */
+
+    /* ==== investor desk page start ==== */
+
+    .invstr-dsk-bnr-head h1,
+    .ivstr-hwchlp-head h1,
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 38px;
+    }
+
+    .investor-desk-how-we-can-card-main {
+        width: 49%;
+        margin-bottom: 12px;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-prev {
+        top: unset;
+        right: 106px;
+        left: 0 !important;
+        margin: auto;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-next {
+        left: 15px;
+        right: 0 !important;
+        top: unset;
+        margin: auto;
+    }
+
+    .invstr-grp-crd-one-main {
+        width: 49%;
+        margin-bottom: 12px;
+    }
+
+    .investor-desk-how-it-work-section-main {
+        padding: 45px 0px 80px 0px;
+    }
+
+    /* ==== investor desk page End ==== */
+
+    /* ==== Digital marketing page start ==== */
+
+    .digital-marketing-banner {
+        padding: 35px 0px;
+    }
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 38px;
+    }
+
+    .dgtl-mrkting-idea-head-main p {
+        text-align: center;
+    }
+
+    .dgtl-mrkting-idea-head-main h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .dgtl-mrktng-counte {
+        height: unset;
+        max-height: unset;
+        aspect-ratio: 2 / 2;
+    }
+
+    .dgtl-mrktng-box-one-mn {
+        width: 49%;
+        margin-bottom: 24px;
+    }
+
+    .dgtl-mrktng-counte {
+        height: 100%;
+        max-height: 205px;
+    }
+
+    .degital-marketing-idea-main {
+        padding: 0px 0px 35px;
+    }
+
+    /* ==== Digital marketing page End ==== */
+
+    /* ==== promotional marketing page start ==== */
+
+    .prmotn-mrktn-head h5 {
+        font-size: 16px;
+    }
+
+    .prmotin-mrkting-brnd-box-one img {
+        width: 100px;
+    }
+
+    .prmtion-mrkting-brand-prtnr-main {
+        flex-wrap: wrap;
+    }
+
+    .pm-m-our-cllctn-card-head h1 {
+        font-size: 38px;
+    }
+
+    .promotional-marketing-our-collection-main {
+        padding: 35px 0px;
+    }
+
+    .pmtnl-mrktng-our-cllctin-card-one {
+        width: 49%;
+    }
+
+    .pmp-your-brand-matters-mn-two-sec-img {
+        width: 100%;
+        height: 400px;
+        background-size: 100% 100%;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec,
+    .pmp-your-brand-matters-mn-two {
+        width: 100%;
+    }
+
+    .pmp-your-brand-matters-mn-one {
+        flex-wrap: wrap;
+    }
+
+    .pmp-your-brand-matters-mn-two {
+        margin-top: 24px;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec h1 {
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec p {
+        text-align: center;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec .home-page-our-srvcs-cnct-button {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* ==== promotional marketing page End ==== */
+
+    /* ==== contact us page start ==== */
+
+    .cnct-us-cnct-one {
+        margin-bottom: 0;
+        flex-direction: column;
+    }
+
+    .cnct-uscnct-itp-mn {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .contact-us-page-main-contactus {
+        padding: 0px 0px 30px;
+    }
+
+    .contact-us-form-start-mn .cnctpg-submit-btm {
+        margin: unset;
+    }
+
+    /* ==== contact us page End ==== */
+
+}
+
+
+@media screen and (max-width:575px) {
+
+    .logos img {
+        width: 220px;
+    }
+
+    /* ==== home page start ==== */
+
+    .box-card-main {
+        width: 47%;
+        margin-bottom: 12px;
+    }
+
+    .companies-grow-card-one {
+        width: 100%;
+    }
+
+    .banner-home-counte h1,
+    .home-companies-grow-main h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1 {
+        font-size: 30px;
+    }
+
+    .banner-home-counte h2 {
+        font-size: 18px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 20px;
+    }
+
+    .button-main a,
+    .home-banner-button a,
+    .home-dgtl-home-head-button a,
+    .home-page-tips-advice-button a,
+    .footer-button-a a {
+        padding: 10px 40px;
+        font-size: 14px;
+    }
+
+    .home-companies-grow-main p,
+    .dgtl-home-head-prgph-one-main p,
+    .home-tips-advice-card-head h5 {
+        font-size: 16px;
+    }
+
+    .home-companies-grow-counte h5 {
+        font-size: 20px;
+        margin: 12px 0px;
+    }
+
+    .home-compaies-grow-img img {
+        width: 22.33%;
+        filter: brightness(0) saturate(100%) invert(99%) sepia(2%) saturate(0%) hue-rotate(348deg) brightness(117%) contrast(101%);
+    }
+
+    .companies-grow-card-one:hover {
+        border-color: white;
+        background-color: white;
+        transform: scale(1);
+    }
+
+    .home-companies-grow-main,
+    .home-page-our-services-main,
+    .home-degital-marketing-main,
+    .home-page-tips-advice-main,
+    .footer-main {
+        padding: 20px 0px;
+    }
+
+    .testimonial-badges svg {
+        width: 7rem;
+    }
+
+    .dgtl-home-head h1,
+    .footer-head-button h1 {
+        font-size: 40px;
+    }
+
+    .home-page-tips-advice-main {
+        position: relative;
+        padding: 20px 0px 40px 0px !important;
+    }
+
+    .home-page-tips-advice-button {
+        bottom: -16px;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-next {
+        width: 65px;
+        height: 65px;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== brand building page Start ==== */
+
+    .w-design-head h1 {
+        font-size: 36px;
+    }
+
+    .w-design-head p {
+        font-size: 16px;
+    }
+
+    .w-dsign-acdn-card-one-main {
+        width: 100%;
+    }
+
+    .website-design-page-main,
+    .web-design-contact {
+        padding: 20px 0px;
+    }
+
+    /* ==== brand building page End ==== */
+
+    /* ==== investor page start ==== */
+
+    .invstr-dsk-bnr-head h1,
+    .ivstr-hwchlp-head h1,
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 30px;
+        margin-bottom: 24px;
+    }
+
+    .invstr-dsk-bnr-pera p,
+    .id-hwc-c-m-pera p,
+    .investor-dsk-h-it-wrk-head-main p {
+        font-size: 16px;
+    }
+
+    .investor-desk-banner-head-slid h5 {
+        font-size: 20px;
+    }
+
+    .invstr-dsk-bnr-head h1 br {
+        display: none;
+    }
+
+    .investor-desk-how-we-can-card-main {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .investor-desk-how-we-can-help-card-main {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .investor-desk-how-we-can-card-main:hover {
+        background-color: white;
+        transform: scale(1.0);
+    }
+
+    .investor-desk-page-banner-main {
+        padding: 20px 0px;
+    }
+
+    .id-hwc-c-m-head h6 {
+        font-weight: 600;
+    }
+
+    .investor-desk-how-it-work-section-main {
+        padding: 45px 0px 90px 0px;
+    }
+
+    .invstr-grp-crd-one-main {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .ivtr-grp-csty-img img {
+        border-radius: 14px;
+    }
+
+    .invstr-grp-crd-one-main:hover {
+        transform: scale(1.0);
+    }
+
+    /* ==== investor page End ==== */
+
+    /* ==== digital marketing page start ==== */
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 38px;
+    }
+
+    .dgtl-mrkting-idea-head-main h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .dgtl-mrkting-main-flx-box {
+        margin-top: 34px;
+    }
+
+    .dgtl-mrktng-box-one-mn {
+        width: 100%;
+        margin-bottom: 24px;
+    }
+
+    .dgtl-mrktng-counte {
+        height: unset;
+        max-height: unset;
+        aspect-ratio: unset;
+    }
+
+    /* ==== digital marketing page End ==== */
+
+    /* ==== promotional marketing Start ==== */
+
+    .prmotin-mrkting-brnd-box-one {
+        text-align: center;
+    }
+
+    .prmotin-mrkting-brnd-box-one img {
+        width: 70%;
+    }
+
+    .promotional-marketing-our-collection-main {
+        padding: 20px 0px;
+    }
+
+    .pm-m-our-cllctn-card-head h1,
+    .pmp-your-brand-matters-mn-one-sec h1 {
+        font-size: 30px;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec p {
+        font-size: 16px;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec {
+        padding: 30px;
+    }
+
+    .pmp-your-brand-matters-mn-two-sec-img {
+        height: 300px;
+    }
+
+    .pmp-your-brand-matters-main {
+        padding: 20px 0px;
+    }
+
+
+    /* ==== promotional marketing End ==== */
+
+}
+
+
+@media screen and (max-width:480px) {
+
+    /* ==== home page start ==== */
+
+    .logos img {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7489%) hue-rotate(271deg) brightness(102%) contrast(105%);
+        width: 70%;
+    }
+
+    .nav-menu-main {
+        top: 58px;
+        background: black;
+    }
+
+    .banner-home-counte h1,
+    .home-companies-grow-main h1,
+    .home-pg-our-srvcs-head h1,
+    .review-one-home h1,
+    .home-page-tips-advice-one h1 {
+        font-size: 24px;
+    }
+
+    .banner-home-counte h2 {
+        font-size: 16px;
+    }
+
+    .text-repeat #typewriter {
+        font-size: 18px;
+    }
+
+    .box-card-main,
+    .home-banner-logos-images {
+        width: 46%;
+    }
+
+    .home-banner-button {
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+
+    .header-all-logo-main {
+        justify-content: space-between;
+    }
+
+    .home-companies-grow-main h1 {
+        margin-bottom: 10px;
+    }
+
+    .companies-grow-card-main {
+        margin-top: 24px;
+    }
+
+    .home-companies-grow-counte h5,
+    .home-testi-head-one h5 {
+        font-size: 18px;
+    }
+
+    .testimonial-badges {
+        flex-wrap: wrap;
+    }
+
+    .testimonial-badges svg {
+        width: 8rem;
+    }
+
+    .testimonial-badge.w-embed.w-script {
+        margin: auto;
+        margin-top: 16px;
+    }
+
+    .home-testi-counte-one {
+        height: auto;
+        padding: 12px;
+    }
+
+    .home-page-testiprgph p {
+        font-size: 14px;
+    }
+
+    .rh-prnt .rh-name {
+        font-size: 14px;
+    }
+
+    .dgtl-home-head h1,
+    .footer-head-button h1 {
+        font-size: 30px;
+    }
+
+    .home-companies-grow-main p,
+    .dgtl-home-head-prgph-one-main p,
+    .home-tips-advice-card-head h5,
+    .home-page-dgtl-menu-head p {
+        font-size: 16px;
+    }
+
+    .homepage-dgtl-menulistulli ul li {
+        gap: 8px;
+        padding: 8px 5px;
+        font-size: 10px;
+    }
+
+    .homepage-dgtl-menulistulli ul li .color-blue {
+        width: 16px;
+        height: 16px;
+        font-size: 8px;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-track {
+        left: 0;
+        right: 0;
+    }
+
+    .home-page-tips-advice-sld-mn .slick-next {
+        width: 50px;
+        height: 50px;
+    }
+
+    .footer-head-button h1 {
+        margin-bottom: 38px;
+    }
+
+    .button-main a,
+    .home-banner-button a,
+    .home-dgtl-home-head-button a,
+    .home-page-tips-advice-button a,
+    .footer-button-a a {
+        padding: 10px 30px;
+        font-size: 12px;
+    }
+
+    .footer-mail-itp-main {
+        margin-top: 9px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        position: relative;
+    }
+
+    .itp-ftr-one {
+        width: 90%;
+    }
+
+    .sbmt-ftr-btn {
+        position: absolute;
+        right: -18px;
+        bottom: 0px;
+    }
+
+    .wd-faq-main-head {
+        font-size: 17px;
+        padding: 15px 35px 15px 15px;
+        height: auto;
+    }
+
+    .fluentform .ff-el-group {
+        transform: scale(0.8) translateX(-36px);
+    }
+
+    .boxes-main {
+        margin-top: 0px;
+    }
+
+    /* ==== home page End ==== */
+
+    /* ==== investor desk page start ==== */
+
+    .invstr-dsk-bnr-head h1,
+    .ivstr-hwchlp-head h1,
+    .ivstr-hwchlp-head h1,
+    .investor-dsk-h-it-wrk-head-main h1 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .invstr-dsk-bnr-pera {
+        margin-top: 0px;
+    }
+
+    .invstr-dsk-bnr-head h1 {
+        margin-bottom: 15px;
+    }
+
+    .investor-desk-banner-head-slid h5 {
+        font-size: 18px;
+    }
+
+    .investor-desk-page-banner-main,
+    .investor-desk-case-study-main,
+    .investor-how-we-can-help-main {
+        padding: 35px 0px;
+    }
+
+    .ivstr-hwchlp-head-button {
+        margin-top: 24px;
+    }
+
+    .id-hwc-c-m-head h6 {
+        font-size: 18px;
+    }
+
+    .investor-slider-maindlx-mn {
+        width: 100%;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .ivstr-dsk-slide-one p {
+        font-size: 16px;
+        line-height: normal;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-list.draggable {
+        padding: 0px !important;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-next {
+        left: 50px;
+        right: 0 !important;
+        top: unset;
+        margin: auto;
+    }
+
+    .investor-dsk-h-it-wrk-sld-main .slick-prev {
+        top: unset;
+        right: 50px;
+        left: 0 !important;
+        margin: auto;
+    }
+
+    .invstr-dsk-bnr-button .button-main a {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .investor-desk-banner-good-company-main {
+        margin-top: 35px;
+    }
+
+    .investor-desk-how-it-work-section-main {
+        padding: 35px 0px 90px 0px;
+    }
+
+    .investor-dsk-h-it-wrk-head-main {
+        margin-bottom: 35px;
+    }
+
+    .ivstr-dsk-slide-one h5 {
+        font-size: 20px;
+    }
+
+    .ivstr-dsk-slide-one {
+        height: auto;
+        border: 1px solid white;
+        border-radius: 6px;
+        margin: 0px 12px;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* ==== investor desk page End ==== */
+
+
+    /* ==== digital marketing page start ==== */
+
+    .digital-mrkting-banner-head h1 {
+        font-size: 24px;
+        margin-bottom: 0px;
+    }
+
+    .dgtl-mrkting-idea-head-main h1 {
+        font-size: 24px;
+    }
+
+    .dgtl-mrkting-idea-head-main p {
+        font-size: 16px;
+    }
+
+    .dgtl-mrktng-tag {
+        font-size: 16px;
+    }
+
+    .dgtl-mrktng-counte {
+        padding: 18px;
+    }
+
+    .dgtl-mrktng-counte h5 {
+        font-size: 18px;
+    }
+
+    /* ==== digital marketing page End ==== */
+
+    /* ==== promotion marketing page start ==== */
+
+    .prmotin-mrkting-brnd-box-one {
+        text-align: center;
+        width: 49%;
+    }
+
+    .prmotin-mrkting-brnd-box-one img {
+        width: 50%;
+    }
+
+    .pm-m-our-cllctn-card-head h1 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .pmtnl-mrktng-our-cllctin-card-one {
+        width: 100%;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec h1 {
+        font-size: 24px;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec {
+        padding: 24px;
+    }
+
+    .pmp-your-brand-matters-mn-one-sec p {
+        font-size: 16px;
+    }
+
+    .pmp-your-brand-matters-mn-two-sec-img {
+        height: 250px;
+    }
+
+    .wd-call-us-cnct-sec .wd-call-us-cnct-sec-one {
+        width: 28%;
+        font-size: 14px;
+    }
+
+    .wd-call-us-cnct-sec .wd-call-us-cnct-sec-two {
+        font-size: 14px;
+        width: 70%;
+    }
+
+    /* ==== promotion marketing page End ==== */
+
+
+    /* ==== contact us page start ==== */
+
+    .cnct-us-cnct-one.catpchacnctform {
+        transform: scale(0.8) translateX(-36px);
+    }
+
+    /* ==== contact us page End ==== */
+
+}
+
+@media screen and (max-width:320px) {
+
+    .homepage-dgtl-menulistulli {
+        flex-direction: column;
+    }
+
+    .homepage-dgtl-menulistulli ul {
+        width: 100%;
+    }
+
+    .homepage-dgtl-menulistulli ul li {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .homepage-dgtl-menulistulli ul li .color-blue {
+        width: 22px;
+        height: 22px;
+        font-size: 12px;
+    }
+
+    .w-design-head {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .w-design-head h1 {
+        font-size: 30px;
+    }
+
+    .wd-faq-main-head {
+        font-size: 14px;
+        padding: 15px 30px 15px 15px;
+        height: auto;
+    }
+
+}

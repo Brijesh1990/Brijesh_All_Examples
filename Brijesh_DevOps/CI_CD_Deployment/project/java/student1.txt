@@ -1,0 +1,25 @@
+Student 1 – Task: Hello Java App
+
+Repository name: java_hello_student1
+App Port: 8081
+
+Task:
+
+Simple Java or Spring Boot app prints:
+“Hello from Student 1 on AWS!”
+
+Dockerfile builds and runs the app.
+
+Docker Compose exposes port 8081.
+
+Jenkins pipeline automates build → image → deploy.
+
+Marks (out of 5):
+
+Criteria	Marks
+App runs and prints correct text	1
+Dockerfile works	1
+Docker Compose runs container	1
+Jenkins pipeline builds/deploys	1
+App accessible via browser	1
+Total	5

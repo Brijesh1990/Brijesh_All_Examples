@@ -1,0 +1,290 @@
+{
+  "contact-us": [
+    {
+      "id": "8269",
+      "name": "rajesh",
+      "email": "rajesh@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "i am rajesh"
+    },
+    {
+      "id": "56f8",
+      "name": "jigar",
+      "email": "jigar@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "a51f",
+      "name": "jigar",
+      "email": "jigar@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "8550",
+      "name": "sameer",
+      "email": "sameer007@gmail.com",
+      "phone": "82121221212",
+      "subject": "hi",
+      "message": "24x7 customers support"
+    },
+    {
+      "id": "e110",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "phone": "9965232323",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "16bd",
+      "name": "abc",
+      "email": "abcd@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi "
+    },
+    {
+      "id": "047d",
+      "name": "raju",
+      "email": "raju@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "2495",
+      "name": "brijesh",
+      "email": "bkpandey.pandey@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "c780",
+      "name": "brijesh",
+      "email": "bkpandey.pandey@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "0261",
+      "name": "brijesh",
+      "email": "bkpandey.pandey@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "7f11",
+      "name": "abc",
+      "email": "bkpandey.pandey@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "g"
+    },
+    {
+      "id": "73d7",
+      "name": "aaaa",
+      "email": "bkpandey.pandey@gmail.com",
+      "phone": "9998003879",
+      "subject": "hisds54354",
+      "message": "654545"
+    },
+    {
+      "id": "a460",
+      "name": "krupal",
+      "email": "krunal@gmail.com",
+      "phone": "9998003879",
+      "subject": "hi",
+      "message": "hi"
+    },
+    {
+      "id": "49ed",
+      "name": "shakti",
+      "email": "shakti@gmail.com",
+      "phone": "99980038799",
+      "subject": "hi i am shakti",
+      "message": "hi shakti"
+    }
+  ],
+  "feedback-us": [
+    {
+      "id": "5a11"
+    }
+  ],
+  "customers": [
+    {
+      "id": "002f"
+    }
+  ],
+  "cart": [
+    {
+      "id": "a725",
+      "imgurl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAMjGF0qeyWggz3clivcR7hvKBJ4Ogd1H5w&s",
+      "productname": "Oppo A5",
+      "oldprice": "8500",
+      "newprice": "6500",
+      "qty": "1",
+      "descriptions": "What is OPP film? Oriented Polypropylene is known as OPP. This polypropylene film is monoaxially stretched in either the transverse or longitudinal direction."
+    },
+    {
+      "id": "bc0f",
+      "imgurl": "https://m.media-amazon.com/images/I/71H8-NTsNGL.jpg",
+      "productname": "samsung guru",
+      "oldprice": "1850",
+      "newprice": "1450",
+      "qty": "1",
+      "descriptions": "good"
+    },
+    {
+      "id": "94b5",
+      "imgurl": "https://rukminim2.flixcart.com/image/750/900/knw2v0w0/cases-covers/back-cover/p/a/s/tp-bm-4578-mobicases-original-imag2h5hff7quc9f.jpeg?q=20&crop=false",
+      "productname": "vivo v8",
+      "oldprice": "8500",
+      "newprice": "5800",
+      "qty": "1",
+      "descriptions": "good"
+    },
+    {
+      "id": "dd61",
+      "imgurl": "https://electronicparadise.in/cdn/shop/files/3_6750cc1f-6333-4677-a504-a1d76cefd8f7.jpg?v=1717063633&width=1406",
+      "productname": "Whirlpool",
+      "oldprice": "35000",
+      "newprice": "28500",
+      "qty": "1",
+      "descriptions": "good"
+    },
+    {
+      "id": "f9f4",
+      "imgurl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAMjGF0qeyWggz3clivcR7hvKBJ4Ogd1H5w&s",
+      "productname": "Oppo A5",
+      "oldprice": "8500",
+      "newprice": "6500",
+      "qty": "1",
+      "descriptions": "What is OPP film? Oriented Polypropylene is known as OPP. This polypropylene film is monoaxially stretched in either the transverse or longitudinal direction."
+    },
+    {
+      "id": "8345",
+      "imgurl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAMjGF0qeyWggz3clivcR7hvKBJ4Ogd1H5w&s",
+      "productname": "Oppo A5",
+      "oldprice": "8500",
+      "newprice": "6500",
+      "qty": "1",
+      "descriptions": "What is OPP film? Oriented Polypropylene is known as OPP. This polypropylene film is monoaxially stretched in either the transverse or longitudinal direction."
+    }
+  ],
+  "checkout": [
+    {
+      "id": "0d99"
+    }
+  ],
+  "addcategory": [
+    {
+      "id": "15d5",
+      "category": "Electronics",
+      "categoryDesc": "good for lectronics",
+      "dateInp": "2024-11-28"
+    },
+    {
+      "id": "cecf",
+      "category": "Home Appliences",
+      "categoryDesc": "good for lectronics",
+      "dateInp": "2024-11-28"
+    },
+    {
+      "id": "5d70",
+      "category": "Home & Furnitures",
+      "categoryDesc": "good for Home",
+      "dateInp": "2024-11-28"
+    }
+  ],
+  "addsubcategory": [
+    {
+      "id": "b7b0",
+      "category": "Electronics",
+      "subcategory": "mobiles",
+      "subcategoryDesc": "mobiles",
+      "dateInp": "0005-05-04"
+    },
+    {
+      "id": "f0f9",
+      "category": "Home Appliences",
+      "subcategory": "Refrigerator",
+      "subcategoryDesc": "good",
+      "dateInp": "2024-11-28"
+    }
+  ],
+  "addproducts": [
+    {
+      "id": "c37f",
+      "categoryname": "Electronics",
+      "subcategoryname": "mobiles",
+      "imgurl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAMjGF0qeyWggz3clivcR7hvKBJ4Ogd1H5w&s",
+      "productname": "Oppo A5",
+      "oldprice": "8500",
+      "newprice": "6500",
+      "qty": "1",
+      "descriptions": "What is OPP film? Oriented Polypropylene is known as OPP. This polypropylene film is monoaxially stretched in either the transverse or longitudinal direction.",
+      "date": "2024-12-03"
+    },
+    {
+      "id": "c2d2",
+      "categoryname": "Electronics",
+      "subcategoryname": "mobiles",
+      "imgurl": "https://d2xamzlzrdbdbn.cloudfront.net/products/fc77cb56-0504-47d7-94d5-c89a4a48c0b7.jpg",
+      "productname": "sasung a5",
+      "oldprice": "5500",
+      "newprice": "4500",
+      "qty": "1",
+      "descriptions": "Samsung Group is a South Korean multinational manufacturing conglomerate headquartered in Samsung Digital City, Suwon, South Korea.",
+      "date": "2024-12-03"
+    },
+    {
+      "id": "5e3a",
+      "categoryname": "Home & Furnitures",
+      "subcategoryname": "Refrigerator",
+      "imgurl": "https://electronicparadise.in/cdn/shop/files/3_6750cc1f-6333-4677-a504-a1d76cefd8f7.jpg?v=1717063633&width=1406",
+      "productname": "Whirlpool",
+      "oldprice": "35000",
+      "newprice": "28500",
+      "qty": "1",
+      "descriptions": "good",
+      "date": "2024-12-03"
+    },
+    {
+      "id": "2d9c",
+      "categoryname": "Electronics",
+      "subcategoryname": "mobiles",
+      "imgurl": "https://rukminim2.flixcart.com/image/750/900/knw2v0w0/cases-covers/back-cover/p/a/s/tp-bm-4578-mobicases-original-imag2h5hff7quc9f.jpeg?q=20&crop=false",
+      "productname": "vivo v8",
+      "oldprice": "8500",
+      "newprice": "5800",
+      "qty": "1",
+      "descriptions": "good",
+      "date": ""
+    },
+    {
+      "id": "9bb8",
+      "categoryname": "Electronics",
+      "subcategoryname": "mobiles",
+      "imgurl": "https://m.media-amazon.com/images/I/71H8-NTsNGL.jpg",
+      "productname": "samsung guru",
+      "oldprice": "1850",
+      "newprice": "1450",
+      "qty": "1",
+      "descriptions": "good",
+      "date": "2024-12-03"
+    }
+  ],
+  "manage-orders": [
+    {
+      "id": "d249"
+    }
+  ]
+}

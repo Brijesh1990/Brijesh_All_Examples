@@ -1,0 +1,77 @@
+Step 1: Create a new GitHub repository — python_hello_student
+Step 2: Create files — app.py, requirements.txt, Dockerfile, Jenkinsfile
+Step 3: Write a simple Flask app in app.py
+Step 4: Add required dependency in requirements.txt
+Step 5: Create a Dockerfile for building a Python image
+Step 6: Initialize Git, commit files, and push to GitHub main branch
+Step 7: Open Jenkins and create a new pipeline job
+Step 8: In pipeline configuration, select “Pipeline script from SCM” and enter GitHub URL
+Step 9: Add Jenkinsfile stages — checkout, build image, run container, test app
+Step 10: Save and run Jenkins build
+Step 11: Verify container is running using Docker commands
+Step 12: Access app in browser using EC2 public IP and port 5000
+
+--------------------------------------------------------------------------------------------------
+
+snapshot 1 – GitHub Repository (1 Mark)
+
+
+Repo on GitHub (e.g., https://github.com/vipulitinfra/python_hello_student)
+
+Files visible: app.py, Dockerfile, requirements.txt, Jenkinsfile
+
+ Marks: 1/5
+
+ Snapshot 2 – Jenkins Pipeline Success (1 Mark)
+
+
+
+Jenkins build console with “Finished: SUCCESS”
+
+Stages visible: Checkout → Build Image → Run Container
+
+ Marks: 1/5
+
+ Snapshot 3 – Docker Image Created (1 Mark)
+
+ Command:
+
+sudo docker images
+
+
+Show:
+
+Image name (e.g., python_hello_student)
+
+TAG: latest
+
+CREATED: few seconds/minutes ago
+
+Marks: 1/5
+
+ Snapshot 4 – Running Container (1 Mark)
+
+Command:
+
+sudo docker ps
+
+
+Show:
+
+Container running
+
+PORTS: 0.0.0.0:5000->5000/tcp
+
+ Marks: 1/5
+
+ Snapshot 5 – Application Output (1 Mark)
+
+ Show:
+Browser or curl output
+
+http://<EC2-Public-IP>:5000
+
+
+Output example:
+
+Hello from Student 1 (Vipul Infra)

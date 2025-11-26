@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "taskname": "ci/cd deployements operation",
+      "addeddate": "2024-11-08",
+      "users": "sameer",
+      "id": "7b30"
+    },
+    {
+      "id": "e53e",
+      "taskname": "angular",
+      "addeddate": "2024-11-09",
+      "users": "sameer"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Student 3 – Task: Greeting App
+
+Repository name: java_greet_student3
+App Port: 8083
+
+Task:
+
+Java app prints:
+“Good Morning from Student 3!”
+
+Docker Compose exposes port 8083.
+
+Jenkins builds and deploys image automatically.
+
+Marks (out of 5):
+
+Criteria	Marks
+App output correct	1
+Dockerfile builds image	1
+Compose runs correctly	1
+Jenkins pipeline executes	1
+Output verified	1
+Total	5

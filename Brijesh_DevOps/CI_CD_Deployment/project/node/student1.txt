@@ -1,0 +1,26 @@
+Student 1 – Task: Hello Node App
+
+Repo name: node_hello_student1
+
+Task Description:
+
+Create a Node.js app that prints:
+“Hello from Student 1 on AWS!”
+
+App should run on port 3000.
+
+Dockerfile builds and runs the app.
+
+Docker Compose file exposes port 3000.
+
+Jenkins pipeline automatically builds and deploys the container.
+
+Marks (out of 5):
+
+Criteria	Marks
+App runs and prints correct text	1
+Dockerfile works	1
+Docker Compose runs container	1
+Jenkins pipeline builds image	1
+App accessible in browser	1
+Total	5

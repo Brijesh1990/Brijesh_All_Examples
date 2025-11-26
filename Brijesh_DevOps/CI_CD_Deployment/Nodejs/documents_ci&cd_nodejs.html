@@ -1,0 +1,177 @@
+Node.js Docker CI/CD Project — Complete Practical (Step by Step)
+📌 Step 1: Create a new GitHub repository
+
+Repo name: node_hello_student
+You can create it empty (no README, no .gitignore).
+
+You can create it empty (no README, no .gitignore).
+
+📌 Step 2: Create project folder & files
+
+mkdir node_hello_student
+cd node_hello_student
+
+touch app.js package.json Dockerfile Jenkinsfile
+
+📌 Step 3: Write a simple Node.js “Hello” app — app.js
+
+Create app.js:
+
+const http = require('http');
+
+const hostname = '0.0.0.0';
+const port = 3000;
+
+const server = http.createServer((req, res) => {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/plain');
+  res.end('Hello Students! Welcome to Node.js CI/CD Pipeline 🚀\n');
+});
+
+server.listen(port, hostname, () => {
+  console.log(`Server running at http://${hostname}:${port}/`);
+});
+
+
+📌 Step 4: Create package.json
+
+{
+  "name": "node_hello_student",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for CI/CD using Docker & Jenkins",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Student",
+  "license": "ISC"
+}
+
+
+📌 Step 5: Create Dockerfile
+
+# Step 1: Use official Node.js image
+FROM node:18
+
+# Step 2: Set working directory
+WORKDIR /app
+
+# Step 3: Copy files
+COPY package.json .
+COPY app.js .
+
+# Step 4: Install (if needed)
+RUN npm install
+
+# Step 5: Expose port
+EXPOSE 3000
+
+# Step 6: Run Node app
+CMD ["npm", "start"]
+
+
+📌 Step 6: Jenkinsfile (CI/CD pipeline)
+
+This is a simple 3-stage pipeline:
+
+✔ Checkout
+✔ Build Docker image
+✔ Run Docker container
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Build Docker Image') {
+            steps {
+                sh 'sudo docker build -t node_hello_student .'
+            }
+        }
+
+        stage('Run Docker Container') {
+            steps {
+                sh '''
+                    sudo docker stop node_app || true
+                    sudo docker rm node_app || true
+                    sudo docker run -d -p 3000:3000 --name node_app node_hello_student
+                '''
+            }
+        }
+    }
+}
+
+
+Step 7: Initialize Git & Push to GitHub
+
+git init
+git add .
+git commit -m "Initial Node.js CI/CD project"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/node_hello_student.git
+git push -u origin main
+
+
+📌 Step 8: Open Jenkins → Create New Pipeline Job
+
+1)Click New Item
+2)Enter name: node_hello_student_pipeline
+3)Select Pipeline
+4)Click OK
+
+
+📌 Step 9: Configure Pipeline → Script from SCM
+
+SCM: Git
+
+Repository URL:
+https://github.com/YOUR-USERNAME/node_hello_student.git
+
+Branch: main
+
+Script Path: Jenkinsfile
+
+Save.
+
+📌 Step 10: Build Now
+
+Click Build Now
+You should see:
+✔ Checkout
+✔ Docker build
+✔ Docker run
+
+
+📌 Step 11: Check Docker image
+
+sudo docker images
+
+You should see:
+
+node_hello_student   latest   <IMAGE_ID>
+
+
+📌 Step 12: Check running container
+sudo docker ps
+
+Expected:
+
+CONTAINER ID   IMAGE               NAME       STATUS       PORTS
+xxxxxx         node_hello_student  node_app   Up 10 sec    0.0.0.0:3000->3000/tcp
+
+
+📌 Step 13: Access Node.js App in Browser
+
+Open:
+
+http://<EC2-Public-IP>:3000
+
+You should see:
+
+Hello Students! Welcome to Node.js CI/CD Pipeline 🚀
+

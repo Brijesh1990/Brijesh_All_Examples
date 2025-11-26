@@ -1,0 +1,23 @@
+Student 5 – Task: Time Display App
+
+Repository name: java_time_student5
+App Port: 8085
+
+Task:
+
+Java app prints:
+“Current time from Student 5: <time>”
+
+Docker Compose exposes port 8085.
+
+Jenkins automates build → image → deploy.
+
+Marks (out of 5):
+
+Criteria	Marks
+Time output correct	1
+Dockerfile builds	1
+Compose runs container	1
+Jenkins pipeline successful	1
+App verified in browser	1
+Total	5
