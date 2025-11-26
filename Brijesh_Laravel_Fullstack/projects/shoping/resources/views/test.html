@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Category Page UI</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1052FF',
+                        'soft-gray': '#f5f7fa',
+                        'dark-text': '#1f2937',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for aesthetic enhancements */
+        .category-item {
+            transition: all 0.2s ease-in-out;
+        }
+        .category-item:hover:not(.active) {
+            transform: translateX(4px);
+            background-color: #e5e7eb; /* Subtle hover effect */
+        }
+        /* Style for the active (selected) category item - text-only */
+        .active {
+            font-weight: 700; /* Slightly bolder */
+            color: #1052FF; /* Primary blue text */
+            background-color: #e0e7ff; /* Primary color background for active item */
+        }
+        /* Removed all icon-related custom CSS */
+    </style>
+</head>
+<body class="bg-soft-gray min-h-screen font-sans text-dark-text">
+
+    <!-- Header/Navigation Bar -->
+    <header class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-primary-blue">Shop Name</h1>
+            <input type="text" placeholder="Search products..." class="hidden md:block p-2 border border-gray-300 rounded-lg focus:ring-primary-blue focus:border-primary-blue">
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+        <h2 class="text-3xl font-extrabold mb-6">Explore Our Collections</h2>
+
+        <!-- Main Content Grid: Unequal Split -->
+        <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-12 gap-6">
+
+            <!-- 1. Categories Sidebar (Static Content - TEXT ONLY) -->
+            <aside class="md:col-span-1 lg:col-span-3 bg-white p-4 rounded-xl shadow-lg h-fit sticky top-4">
+                <h3 class="text-lg font-semibold mb-4 border-b pb-2">Categories</h3>
+                <nav>
+                    <ul id="category-list" class="space-y-1">
+                        
+                        <!-- Static Category Item 1 (Active) - No Icon -->
+                        <!-- Classes adjusted: removed 'group', 'flex items-center', and 'space-x-3' -->
+                        <li class="category-item active cursor-pointer p-3 rounded-lg text-gray-700">
+                            <span class="text-sm">Home Decor</span>
+                        </li>
+
+                        <!-- Static Category Item 2 - No Icon -->
+                        <li class="category-item cursor-pointer p-3 rounded-lg text-gray-700">
+                            <span class="text-sm">Personalized Gifting</span>
+                        </li>
+                        
+                        <!-- Static Category Item 3 - No Icon -->
+                        <li class="category-item cursor-pointer p-3 rounded-lg text-gray-700">
+                            <span class="text-sm">Dining & Kitchen</span>
+                        </li>
+
+                        <!-- Static Category Item 4 - No Icon -->
+                        <li class="category-item cursor-pointer p-3 rounded-lg text-gray-700">
+                            <span class="text-sm">Fashion & Lifestyle</span>
+                        </li>
+
+                        <!-- Static Category Item 5 - No Icon -->
+                        <li class="category-item cursor-pointer p-3 rounded-lg text-gray-700">
+                            <span class="text-sm">Spiritual & Festive</span>
+                        </li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- 2. Products Display Area (Static Content) -->
+            <section class="md:col-span-3 lg:col-span-9">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 id="product-section-title" class="text-2xl font-bold">Home Decor</h3>
+                    <div class="flex items-center space-x-2 text-sm text-gray-500">
+                        <span>Sort by:</span>
+                        <select class="p-1 border rounded-lg">
+                            <option>Newest</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    
+                    <!-- Static Product Card 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/1052FF/ffffff?text=Abstract+Art" alt="Abstract Art Canvas" class="w-full h-40 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-base font-semibold truncate">Abstract Art Canvas</h4>
+                            <p class="text-primary-blue font-bold text-lg mt-1">₹1,200</p>
+                            <button class="mt-3 w-full bg-primary-blue text-white py-2 rounded-lg text-sm hover:bg-blue-600 transition duration-150 shadow-lg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Static Product Card 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/4F46E5/ffffff?text=Ceramic+Vase" alt="Ceramic Vase Set" class="w-full h-40 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-base font-semibold truncate">Ceramic Vase Set</h4>
+                            <p class="text-primary-blue font-bold text-lg mt-1">₹850</p>
+                            <button class="mt-3 w-full bg-primary-blue text-white py-2 rounded-lg text-sm hover:bg-blue-600 transition duration-150 shadow-lg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Static Product Card 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/F97316/ffffff?text=Cushion+Covers" alt="Geometric Cushion Covers" class="w-full h-40 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-base font-semibold truncate">Geometric Cushion Covers</h4>
+                            <p class="text-primary-blue font-bold text-lg mt-1">₹499</p>
+                            <button class="mt-3 w-full bg-primary-blue text-white py-2 rounded-lg text-sm hover:bg-blue-600 transition duration-150 shadow-lg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Static Product Card 4 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/EAB308/ffffff?text=Scented+Candle" alt="Scented Candle" class="w-full h-40 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-base font-semibold truncate">Scented Candle</h4>
+                            <p class="text-primary-blue font-bold text-lg mt-1">₹350</p>
+                            <button class="mt-3 w-full bg-primary-blue text-white py-2 rounded-lg text-sm hover:bg-blue-600 transition duration-150 shadow-lg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
